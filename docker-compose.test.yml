@@ -1,0 +1,109 @@
+services:
+
+  # -----------------------------------------------------------------------
+  # Unit + Integration tests (SQLite in-memory, без PostgreSQL)
+  # -----------------------------------------------------------------------
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - PYTHONPATH=/app
+      - DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/telegram_ai_bot
+      - REDIS_URL=redis://redis:6379/0
+      - OPENAI_API_KEY=test-key
+      - BOT_TOKEN=test-token
+    volumes:
+      - .:/app                     # hot-reload кода без пересборки
+      - /app/__pycache__           # не монтируем кэш хоста
+    command: >
+      pytest tests/unit tests/integration tests/e2e
+      -v --tb=short
+      --cov=app --cov-report=term-missing
+      --cov-report=html:/app/htmlcov
+    profiles:
+      - test
+
+  # -----------------------------------------------------------------------
+  # Нагрузочный тест (Locust)
+  # -----------------------------------------------------------------------
+  locust:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - PYTHONPATH=/app
+    ports:
+      - "8089:8089"
+    command: >
+      locust -f scripts/locustfile.py
+      --host http://backend:8000
+      --headless -u 10 -r 2 --run-time 60s
+      --csv /app/scripts/load_test_results
+    depends_on:
+      - backend
+    profiles:
+      - loadtest
+
+  # -----------------------------------------------------------------------
+  # Эксперименты (раздел 2.3 ВКР)
+  # -----------------------------------------------------------------------
+  experiment:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - PYTHONPATH=/app
+    command: python scripts/run_experiment.py --url http://backend:8000
+    depends_on:
+      - backend
+    profiles:
+      - experiment
+
+  # -----------------------------------------------------------------------
+  # Инфраструктура (копируем из infra чтобы тесты были самодостаточны)
+  # -----------------------------------------------------------------------
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: telegram_ai_bot
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    profiles:
+      - loadtest
+      - experiment
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    profiles:
+      - loadtest
+      - experiment
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: uvicorn app.backend.main:app --host 0.0.0.0 --port 8000
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/telegram_ai_bot
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    profiles:
+      - loadtest
+      - experiment

@@ -1,0 +1,23 @@
+.git
+.gitignore
+
+# Local environments
+.env
+.env.*
+venv/
+venv_linux/
+.venv/
+
+# Python cache and tooling output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editor/OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

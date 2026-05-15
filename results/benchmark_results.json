@@ -1,0 +1,3414 @@
+{
+  "metadata": {
+    "started_at": "2026-05-03T09:13:29.158351+00:00",
+    "finished_at": "2026-05-03T09:13:55.870512+00:00",
+    "duration_s": 26.712,
+    "mode": "asgi",
+    "url": null,
+    "n_requests": 100,
+    "throughput_requests": 50,
+    "concurrency_levels": [
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "compare_sync": true,
+    "processing_delay_ms": 2300.0
+  },
+  "async_queue": {
+    "latency": {
+      "summary": {
+        "count": 100,
+        "mean_ms": 31.74,
+        "p50_ms": 31.71,
+        "p95_ms": 42.26,
+        "p99_ms": 63.27,
+        "min_ms": 15.21,
+        "max_ms": 147.22,
+        "std_ms": 13.74
+      },
+      "raw": [
+        {
+          "latency_ms": 62.423600000329316,
+          "trace_id": "bench-f587635b-b3b4-41e8-967d-ac17c071593a",
+          "session_id": "0fb8c0b3-fd6a-4170-a24c-326cde524cf5",
+          "task_id": "8f89e595-a009-4c70-ad14-871d1525d36c",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 15.21300000604242,
+          "trace_id": "bench-2e8e6f55-9e9c-4b49-9571-7bdd71e1c249",
+          "session_id": "d5deb271-9101-485a-bc12-ffc4aff1b226",
+          "task_id": "3b3177af-8a6c-43ef-9e3c-4502149b299f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 32.22199995070696,
+          "trace_id": "bench-8a977f93-fc7b-45c7-8f1d-3c46a51fd141",
+          "session_id": "6352a0ec-014d-42fc-b62d-e59022e85c4f",
+          "task_id": "fe76ead7-7fe9-4871-8a03-ff5228c8d6c3",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 28.091600048355758,
+          "trace_id": "bench-85e71522-08ac-473d-8282-3116e26b3d9d",
+          "session_id": "d532963a-5297-4398-bbf0-d9128ce0ea2a",
+          "task_id": "776a28b7-c90a-4284-966e-9c5e11ce84cb",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 24.57080001477152,
+          "trace_id": "bench-76d533db-9b2b-4e0b-894d-5ace91847e26",
+          "session_id": "3c7a3db5-ea8f-40b6-bf10-e499e17e9b60",
+          "task_id": "3ae8e4bf-09fb-45b3-9454-5afe69538d01",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 18.85759993456304,
+          "trace_id": "bench-e64a53e6-e977-4546-8d32-97aa27594b50",
+          "session_id": "acd92df2-9cec-432b-bc16-da6f1111ff01",
+          "task_id": "1c4e65ac-0514-41cf-bbf2-c9cc031c7b79",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 21.61240007262677,
+          "trace_id": "bench-621d8422-e10a-4805-a7eb-f721a032dfb0",
+          "session_id": "fa799058-5cf4-4e15-be89-84224a207c3f",
+          "task_id": "dcc99e72-394b-4dfd-9ae0-c6e4c8b24aaf",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.190199953503907,
+          "trace_id": "bench-361f3c3a-b7d9-439e-b3c9-d8f57d6290a6",
+          "session_id": "d9318078-b03a-4793-a9c9-c57595785a2b",
+          "task_id": "97951783-2e0b-4f8c-9b1b-76db4c9c0017",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 18.30829994287342,
+          "trace_id": "bench-7f631bfb-0f00-4d0d-a039-2b24b1c4c2af",
+          "session_id": "da3e1ea8-1cad-48df-a2f5-95f888ed8155",
+          "task_id": "86f30494-83e7-4768-a6d5-839a1c5a0f50",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 19.468699931167066,
+          "trace_id": "bench-367da087-e096-42f0-8408-577ac0c67add",
+          "session_id": "d22a4eee-9732-4a1a-9822-6d38c439e2a3",
+          "task_id": "710ae425-e727-4437-a6ef-3f56ba5073c4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 18.026100005954504,
+          "trace_id": "bench-5d836acf-8e4e-4ea4-a23c-45c8cd8eb8fa",
+          "session_id": "afb59eae-5315-4da8-b5b3-a66df27717e4",
+          "task_id": "f5b530ff-0fea-4512-a600-9438e54a5bb7",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 26.300400029867887,
+          "trace_id": "bench-21500ea1-7dd7-4bc3-a882-d68a9ccf9c8f",
+          "session_id": "1bb280c3-08f2-4410-85f7-fc421d468643",
+          "task_id": "74aea700-01da-40ab-a9c6-8a481d4b72f9",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 18.75109993852675,
+          "trace_id": "bench-6c52edd3-6894-4b72-8f00-9a884d86c123",
+          "session_id": "a4f571e0-f8ce-43d5-bd73-502ce2088a28",
+          "task_id": "9b821ccf-0ef5-446f-b9e0-a5a70877bc48",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 19.264500006102026,
+          "trace_id": "bench-c4ab82c6-cd61-42ac-9ef4-dd09c405ea87",
+          "session_id": "7eedd521-3788-4602-8ff2-3ffeda7a25ed",
+          "task_id": "511f44fd-dcc3-4928-8bc9-08b00a4228ef",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 147.2168000182137,
+          "trace_id": "bench-c44d2fa7-9e8a-4829-8793-92f5e8d0ce57",
+          "session_id": "226cce38-4f98-4bf1-a8f5-d921c4d65953",
+          "task_id": "be2902fc-afab-4c52-a3a0-e69b3ca70f0a",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.73219997249544,
+          "trace_id": "bench-7a6a164d-9e6a-4494-9983-e67632f9bc8f",
+          "session_id": "1afc4f88-7dfc-4f6f-a6e5-f21a1da50d22",
+          "task_id": "21005228-e812-4a74-9f26-d2624672c7ad",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 43.592499918304384,
+          "trace_id": "bench-07eb38f7-d08d-4432-b618-bbebaa8c2d15",
+          "session_id": "44f11ab9-345e-4a43-bb0a-468c130896bf",
+          "task_id": "093cb555-5966-4c67-bce5-3e41acfb27a9",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.941399961709976,
+          "trace_id": "bench-c1bcd364-b0b0-4799-9f05-7b8433f6e1a9",
+          "session_id": "7f5dd6cd-6969-4c42-a47d-995efd2937d6",
+          "task_id": "532624e0-2f59-4fb3-b9b9-bd8c6708036b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.73019998334348,
+          "trace_id": "bench-c78b9b3d-d5ce-4c68-96b8-7fcf3af7a6ed",
+          "session_id": "1181116b-db62-4b51-8c32-d185f4a70d0f",
+          "task_id": "5b6fbf37-4c79-4126-8330-d0b625e6373d",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 38.70239993557334,
+          "trace_id": "bench-49fddafe-3384-48f5-8729-10e77a508e9e",
+          "session_id": "9981f05c-c5a3-42a0-9dbd-e29ec757e955",
+          "task_id": "6d490c27-fa4c-4293-8efe-ed32c6835503",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 29.55079998355359,
+          "trace_id": "bench-f82b3da7-09a6-455f-8f7d-5c37def85a50",
+          "session_id": "cba81fd9-9a21-40e8-a02e-d145a8517542",
+          "task_id": "6786c8fe-9f85-4bdb-ad27-f335a41bcc41",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.52409990131855,
+          "trace_id": "bench-a233a122-74eb-4339-aafe-e5923d0de72f",
+          "session_id": "0020ee59-c1dc-425a-8666-612c56c8dfc7",
+          "task_id": "3eacf023-0dc4-4610-9667-7ea958e0f2bc",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.53740000259131,
+          "trace_id": "bench-bd2f63b4-9a89-4a2b-a386-da0c4c9f015c",
+          "session_id": "1b3aa02c-bed4-4e7a-9083-8830dfe1d334",
+          "task_id": "a18e9d77-9742-4c94-b795-94918d4f24b9",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.33169994968921,
+          "trace_id": "bench-363b2dbc-23c1-413e-8434-a689be11bcbe",
+          "session_id": "575f500f-0344-4a92-b2fc-fe21a1f802ab",
+          "task_id": "f0f7dd4d-6c61-4249-9f8f-a213425e95d8",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.03199999593198,
+          "trace_id": "bench-87fa8bc8-0dff-41a0-ae63-8f5d6de190bf",
+          "session_id": "facd8e85-eb63-43de-bad0-1352ba5f7110",
+          "task_id": "32d423a9-99f4-4ea5-b6e6-d080a259a9c2",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.79860001243651,
+          "trace_id": "bench-891863eb-e59d-4410-a053-b080e658cdac",
+          "session_id": "e4dd63c6-8369-4e11-9159-597a7431f2f0",
+          "task_id": "7ae0809e-3fe5-4513-8e57-86046c68568a",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.524199918843806,
+          "trace_id": "bench-2812d2cb-bdb2-4a65-b097-303e2b74aa05",
+          "session_id": "3c3adbd6-bc5d-4f07-9499-f214b89608e0",
+          "task_id": "a84799b5-7ef3-48b6-b9b5-b73c6697b63b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 47.454899991862476,
+          "trace_id": "bench-b149f29b-7bec-4bee-8fad-8c844eedbc5a",
+          "session_id": "9572441d-36cd-478b-9b24-3e87eed5997b",
+          "task_id": "51a7625e-4aa6-4058-a394-a143d85b6db4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 42.250200058333576,
+          "trace_id": "bench-d8fa20f4-e45c-49c7-802a-e62fa396b4b1",
+          "session_id": "dc634572-4c28-4c68-847a-e09da33bf9bc",
+          "task_id": "f9b21468-8175-4776-a462-8fcc44aa0043",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 40.15150002669543,
+          "trace_id": "bench-ad5cbf67-893e-44db-aa5f-8de053370db3",
+          "session_id": "58f89311-8c2a-4755-8ca0-2baa8d753014",
+          "task_id": "f2d68abb-ae6c-4d2b-8ad5-bc50924281f8",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.02239994890988,
+          "trace_id": "bench-de508c5f-fd5b-4d6f-9a0d-394ea186eff4",
+          "session_id": "6082812d-2b58-4d92-bd43-fea3ac6b3e1d",
+          "task_id": "ae646ea4-fcb0-479a-bff8-381a248ca391",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 29.086100053973496,
+          "trace_id": "bench-73497550-b45b-426a-bb37-9b44b6f0f792",
+          "session_id": "bcdaab67-9aed-4183-bc6e-7b3445b0ea97",
+          "task_id": "062a53a1-8d46-47d5-a76c-6c8a0d3c0c87",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 35.9056000597775,
+          "trace_id": "bench-e092188a-c130-46c0-8089-3ec95e5b7874",
+          "session_id": "a2551fd8-6c07-4456-91a1-ae2d5aa34f0a",
+          "task_id": "7848b5c2-0087-411b-88bd-a9bf071236c7",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 25.537499925121665,
+          "trace_id": "bench-c93bdf51-a0e1-4017-a6d1-490b10e5d5ff",
+          "session_id": "a115df74-e452-4596-b272-de3a17b6e58a",
+          "task_id": "7dda033c-e564-40f9-ba52-728f7d03e4f4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.758099970407784,
+          "trace_id": "bench-0ea28bbf-c1b2-4b33-b4a5-50e4d8665510",
+          "session_id": "9de89567-3560-45ac-8658-5d847c565a0c",
+          "task_id": "0720f054-40b8-4c98-9afb-cd1eb26a4866",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.930300001055002,
+          "trace_id": "bench-f771ccb3-4302-4d2e-a05e-c54e45b441ef",
+          "session_id": "675fac2b-f77b-4755-b813-08d0a361a21a",
+          "task_id": "523de6e0-e9eb-4995-83b3-a568aa680c29",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.660300040617585,
+          "trace_id": "bench-6c24871f-329a-43a1-b8bd-52ad188a0bcf",
+          "session_id": "96167bf7-7bcf-4594-bd94-c6902a1265cb",
+          "task_id": "e079b27d-450e-40bd-96df-5ab9b305e3a3",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 26.994199957698584,
+          "trace_id": "bench-7bfda5ca-0246-43f0-be9c-772002a9079a",
+          "session_id": "00d74b99-e7de-4779-b658-b26bedb57da0",
+          "task_id": "befae0c3-4c4e-41ce-b03d-ac3da920cba4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 26.446100091561675,
+          "trace_id": "bench-69a86d61-07fa-454d-85cc-8fde23600c70",
+          "session_id": "1a4fab6a-d959-4be4-82d5-1c87793dcba3",
+          "task_id": "d4440be6-fe07-433f-9b37-11fca3424151",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 23.365600034594536,
+          "trace_id": "bench-d332fbf0-0ee2-4ad0-bf86-82c96595cd2b",
+          "session_id": "5f0be9a8-edd3-4567-9b9d-1901632346f4",
+          "task_id": "f8802ee3-5150-4a1b-a3a9-fa8a6a34901b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.74759999010712,
+          "trace_id": "bench-be5d8b0e-69bb-41d8-966e-5ad69489c906",
+          "session_id": "4e45f948-c715-4b33-a293-8c43a89a69b0",
+          "task_id": "0caf4b80-ad50-4899-bb1a-bc9c67d938ff",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 24.853399954736233,
+          "trace_id": "bench-25b2578f-1334-4283-899e-455f8088176c",
+          "session_id": "a4b218b2-4601-474c-a978-0a0e06447a15",
+          "task_id": "adc4cf83-183e-4a8a-a65a-fab4fc86aeea",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.174700051546097,
+          "trace_id": "bench-8f4516d5-51e6-4e01-bfd6-e51e4eb98f1c",
+          "session_id": "c549a57b-582c-4dda-ad37-d9aac67e25b3",
+          "task_id": "919d0856-f7bf-4dba-9cdd-152a0cdc0cfc",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 42.346499976702034,
+          "trace_id": "bench-0ac9dff1-1d28-4ce3-b521-649822c552b4",
+          "session_id": "2e86ab88-9608-40dd-a5d9-16a05e67ec1b",
+          "task_id": "3f07a7e3-b536-4112-87a8-d34ea93309a6",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 21.074900054372847,
+          "trace_id": "bench-f45aa4d7-ffa4-4a69-8d9f-d05e5bbfb4bd",
+          "session_id": "a298a837-6411-4449-8f81-81e5a7f1b092",
+          "task_id": "3d4f68f7-bf64-451a-ac2b-42ea2d3969b4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 35.185699933208525,
+          "trace_id": "bench-02340c3d-247e-4ae2-bf3d-e90f3d1de23d",
+          "session_id": "627223dd-4686-46d8-9ca5-539e0ede44c7",
+          "task_id": "24932a9c-a47c-42d3-915f-88589cea329b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.67620003782213,
+          "trace_id": "bench-571716ac-25f5-4bc7-87ca-f50438cc4db6",
+          "session_id": "24dbd70d-d073-4dff-adc9-179b6484c01e",
+          "task_id": "f3870247-9623-4831-af7f-4946c1d3342f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.58680005557835,
+          "trace_id": "bench-0b80aeda-1122-4f9c-acda-3cbad2f83b5f",
+          "session_id": "fa98ad8f-ee63-4e32-bc40-c8a0e53eace6",
+          "task_id": "2aba4ec5-4401-4f25-8b32-a8ee912be031",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 28.570199967361987,
+          "trace_id": "bench-1f8a8742-75d6-4b79-9fa2-13022e17884e",
+          "session_id": "d8600fca-5520-40a9-adaf-cf7832c81ea3",
+          "task_id": "f946779a-d5c0-4bb1-b2ba-4cb1e261115f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.33419996872544,
+          "trace_id": "bench-da4a7872-89f7-4451-8b43-3f93c5911edb",
+          "session_id": "5908a8fd-8bf3-4636-850b-bcc65b4dffb3",
+          "task_id": "8d1b1135-1c7c-40ea-9a56-0d5a3ad0947c",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 36.62400005850941,
+          "trace_id": "bench-83321dd7-ced9-4d58-b52c-ca08d51dc426",
+          "session_id": "1f002a2d-96e1-47fe-846a-d8346f621968",
+          "task_id": "9b238d7d-35af-418e-914c-438a316f6ec4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.490100025199354,
+          "trace_id": "bench-b2612cdb-3326-4681-9d72-7bd0c835c191",
+          "session_id": "56f3a309-7395-4bc6-b652-2d2ad2f27974",
+          "task_id": "66a08888-40f1-48e3-bda7-e059e6893f6b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 30.917200027033687,
+          "trace_id": "bench-17b66c1c-afa0-43f8-b8e8-e2b8b011658c",
+          "session_id": "3176efb6-9f25-47b6-a63e-c2b1bca7c489",
+          "task_id": "9a29e3d3-3d4a-4990-901d-8593092fe25e",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 33.99519994854927,
+          "trace_id": "bench-439c1ab0-3aa9-4b06-87d5-cef909bfa3a8",
+          "session_id": "ba82ff5f-500b-4f3f-b209-4e6855f8287c",
+          "task_id": "a7fe9eb4-fb57-4589-89ef-a789df3f0bc5",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.28350007440895,
+          "trace_id": "bench-379a9929-7a18-4e8e-8e37-c3f2da396da9",
+          "session_id": "cef83703-5ea0-4cb2-af45-51072bfcb411",
+          "task_id": "da2da183-d1ea-4056-a2c6-1ae0e92ad020",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.35470002517104,
+          "trace_id": "bench-a62a3f15-8974-451f-a4fe-6d455680f5cc",
+          "session_id": "a840a7e3-0b6d-4350-afce-e725e7e67e93",
+          "task_id": "6b0d016b-a237-425c-a216-70ac909b7969",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 32.44249999988824,
+          "trace_id": "bench-936112d9-6282-4645-a665-66b6ea0553a7",
+          "session_id": "421ac3bc-7def-40e3-962d-2a5ad47a69dc",
+          "task_id": "f32dae3c-8def-4d1a-8634-fbbe0f904989",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 30.651999986730516,
+          "trace_id": "bench-1648b25d-9ab0-4fe2-992c-951c9b76c133",
+          "session_id": "593d1455-d872-4c06-8830-219c838b61f6",
+          "task_id": "564feca6-14f1-4bdb-9dbc-213866b0efde",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.804500031284988,
+          "trace_id": "bench-63d96b5c-4512-4e96-a46c-38e2015bf31d",
+          "session_id": "a2190da3-5582-48c9-88eb-d3513d5612f2",
+          "task_id": "7554deea-81c1-4671-9860-a8adb440b3b0",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.62029993534088,
+          "trace_id": "bench-bd78cb52-706c-410b-8711-f3b28fcde395",
+          "session_id": "c36cfe98-079f-4c6c-b6c0-7bf799872e2d",
+          "task_id": "b231dcb4-f39a-4657-ab3c-03ec359db44f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 36.52560000773519,
+          "trace_id": "bench-0539adbf-9db7-43b2-afbb-78b2cf689b3c",
+          "session_id": "c2d09e69-1367-467b-899d-71daeb26af5c",
+          "task_id": "472095e1-0510-4743-8412-d8bc1296ad30",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 29.65419995598495,
+          "trace_id": "bench-68ecd91d-d3e1-463a-bbcc-8b2d3c6acf83",
+          "session_id": "1f05681f-14a5-478a-b567-f131c27494e0",
+          "task_id": "bdee8ead-8ced-4ad7-8845-347fa8a39045",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.73080007825047,
+          "trace_id": "bench-7d654438-3f75-4c5c-9425-77c5c7432d6e",
+          "session_id": "e75888d5-97c3-46c6-a9a6-1de5d86ffd3c",
+          "task_id": "71aaafe4-1815-4376-b8af-7ef6ef67b897",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 29.83960008714348,
+          "trace_id": "bench-6ee07ee9-5e93-401d-9239-74025ee902f1",
+          "session_id": "15d2dc46-9ad4-4bf8-90a2-ffc9b60da6c0",
+          "task_id": "9a78f4e4-3e76-460e-bf39-ca91b4442253",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.573899931274354,
+          "trace_id": "bench-936c4294-b272-4fc5-9cfd-5cbbf25e2199",
+          "session_id": "89d564b9-eb45-426d-925e-789b4600b10a",
+          "task_id": "e56293bf-c108-4fee-9e23-5d443119c936",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 30.463800067082047,
+          "trace_id": "bench-96a6b160-9143-4a4c-b419-457161970583",
+          "session_id": "a4373877-fe15-4b66-82b7-ea7ac1821b31",
+          "task_id": "6efa6199-d283-4bb3-a0c7-b568d074c92d",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 17.409399966709316,
+          "trace_id": "bench-ed0e1417-4c05-4f0d-ad13-7d3facccefcb",
+          "session_id": "d827b0e3-fa7d-492a-8211-655fe0bf7db7",
+          "task_id": "fec54930-2ee3-4fa5-bf81-74d056daf062",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 21.919700084254146,
+          "trace_id": "bench-55c2ba86-48d3-40ae-859c-0082278aa9bc",
+          "session_id": "5569c862-f6a9-49f8-802e-91c983912b31",
+          "task_id": "f41aca2d-8774-4f66-907a-a9e7ccfa26fa",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 20.578399999067187,
+          "trace_id": "bench-bc79ba9c-3d05-4a0c-b1e5-d7c00fc00579",
+          "session_id": "99728f64-492f-4168-9985-e7f6eefa2793",
+          "task_id": "e15efbd3-1b41-4b30-97df-41f7308884f4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 24.792499956674874,
+          "trace_id": "bench-b414f137-f82b-4fe9-8788-0fe7db6085e6",
+          "session_id": "65d4523e-6836-44c2-8503-1029393ed244",
+          "task_id": "1e0c5361-384d-42c2-9122-48626183e0ef",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 24.87780002411455,
+          "trace_id": "bench-ce942064-6270-48b8-9847-b32a979e7eb9",
+          "session_id": "ada044e3-f371-4665-8803-c5584a5a3e96",
+          "task_id": "65b8ee1e-7569-416a-8c37-79023eeb1c5c",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 24.006899911910295,
+          "trace_id": "bench-6ac38724-ca4a-4122-adb2-ac95110f45ac",
+          "session_id": "d5424736-1a36-41dd-af32-345c78842f49",
+          "task_id": "71f71b4f-7fd9-4b4b-aca2-805bc8056b6f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 21.52360009495169,
+          "trace_id": "bench-89658ef9-c6a3-4356-a16b-b064647ac095",
+          "session_id": "e1ddb5fa-ee7c-4f95-832a-31cd22d6755a",
+          "task_id": "2d0f62a6-a5d6-4425-8377-2903108a74a1",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.300999965518713,
+          "trace_id": "bench-01057806-17b8-47ef-aaf2-45da27a2914b",
+          "session_id": "408cfd23-4a14-40da-b963-ef83f33e50d5",
+          "task_id": "095c62ca-7709-4d4f-9c51-d2b947dbaa45",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 28.22009997908026,
+          "trace_id": "bench-902efcbd-7104-4deb-a30f-aac8e2c0c615",
+          "session_id": "35d068b3-3d4f-4de6-80a5-98b1a1b753ed",
+          "task_id": "ed6a7f67-7602-4a8f-88d4-3f5783f59eaf",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.831200001761317,
+          "trace_id": "bench-06f98ec4-3cc2-46c4-b400-112c9ca7bd00",
+          "session_id": "65dc34e3-c382-4132-89cd-eb256c01c790",
+          "task_id": "dfad9bc5-cfbf-4ad3-b2d7-65a067fa0350",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 29.910300043411553,
+          "trace_id": "bench-eaa4d03f-c5fb-4424-ab7d-34561855c62d",
+          "session_id": "5aeaddc6-5a71-4861-a0e5-0517021947b5",
+          "task_id": "f2a35148-e104-41f6-95ae-f3c26c3a0cb0",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.909000012092292,
+          "trace_id": "bench-ae6d1357-73b4-4641-a8c7-302e602744fd",
+          "session_id": "b6625160-7398-4e30-91ad-b2b4bc194fee",
+          "task_id": "43132d4a-1b74-4aad-b4fe-a1b89898902c",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 33.44030003063381,
+          "trace_id": "bench-944196ad-0c39-4467-98dd-c9237cc6fa25",
+          "session_id": "acfe35d2-ff57-4f29-b859-a542fbe0bbed",
+          "task_id": "03361c54-a58f-4a1f-806f-d04fb9c4293f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 38.05009997449815,
+          "trace_id": "bench-ce7e03b1-3ad9-47bf-9898-3c3b44244070",
+          "session_id": "589f36a0-47fd-4b8b-a55e-b15aa789cc45",
+          "task_id": "b5a17e0a-7cf6-45e2-8f78-061af636396f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 33.656699932180345,
+          "trace_id": "bench-2dcb3f30-1d19-4df5-a782-94c5b1c88828",
+          "session_id": "c8708ec0-36cb-4820-b310-58c1f2516297",
+          "task_id": "f7cde1f6-812d-4a1e-8798-e55ca0d28633",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 30.741099966689944,
+          "trace_id": "bench-d2b4a708-76e7-4a5e-ad93-4826d3792f1d",
+          "session_id": "8a8d09f2-f82a-4d9b-92a2-b286e8586b02",
+          "task_id": "1d5d0573-f8d3-4ec6-b8d3-180d9f45507c",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 35.21180001553148,
+          "trace_id": "bench-02c2369c-9f65-4257-a783-749c71da8a1c",
+          "session_id": "3684c1b5-5ea9-4fca-8f4b-4261fe13ff7b",
+          "task_id": "6c542c1c-2c75-44f0-b198-87f3821d34f9",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 39.14310003165156,
+          "trace_id": "bench-c55d5b25-ce60-43c2-b121-3bc7b1ab569b",
+          "session_id": "ccf6c4bf-d1d4-42d9-b447-eaa834328792",
+          "task_id": "730bd64c-fe97-48b0-b1f4-f05355528c26",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 37.01900003943592,
+          "trace_id": "bench-1f5f993a-3840-413a-b1b6-5c9a7320b02e",
+          "session_id": "c91d12c6-17f6-491f-beea-7c99a5bbc30b",
+          "task_id": "6e68a46c-3b57-4a6e-8cc8-533c1965f559",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 27.973200078122318,
+          "trace_id": "bench-25d7a2d0-6afd-48a4-9f51-b39c69baf4a1",
+          "session_id": "d3f69cfa-1d65-43e3-92d8-c48377356e39",
+          "task_id": "e3546165-cd91-4656-9b50-0b4d3b3fdc2d",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.27270008251071,
+          "trace_id": "bench-1ebc912d-66fc-43ac-88f0-c14a7577b868",
+          "session_id": "27ae5d93-b1b7-406f-85f6-72821eb2eb6c",
+          "task_id": "5b85a316-484c-4df8-9ffc-2c6d47131474",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.805400038138032,
+          "trace_id": "bench-18521519-3b14-4052-847f-2aa6d81e36c4",
+          "session_id": "9763a1a1-9a34-4c02-b436-b3d8b8a2f11b",
+          "task_id": "1009c4fc-0cbb-496f-aefe-4efd0307c50f",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 32.72080002352595,
+          "trace_id": "bench-a6b50df5-bf9d-41cd-b0fb-ca9c303c1a8e",
+          "session_id": "514de58e-b2a8-40ae-bced-87042682589f",
+          "task_id": "3397566f-3aa7-4dda-b209-c794dedf8079",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 33.21430005598813,
+          "trace_id": "bench-651fa832-51d0-4575-8764-6ff1f5bf8b6f",
+          "session_id": "f22f6af5-7e8e-43c4-9a43-0d9d05d96870",
+          "task_id": "8580f8cc-84a7-4f52-a770-93121301a511",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 30.80860001500696,
+          "trace_id": "bench-eb6ab3b0-7ef3-46de-b030-c90d60bb09e2",
+          "session_id": "c619e21f-77d5-4a7c-bba9-326f6ef0fabc",
+          "task_id": "5c381b29-7c94-414d-83d8-b697db39422b",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.60700004082173,
+          "trace_id": "bench-ada1e8f0-dde2-40d9-89e8-e07bfc0e6c19",
+          "session_id": "1270b172-38f2-4e30-8b34-cfa7c8b9d393",
+          "task_id": "a82a86e0-b87c-44f8-a5b4-487b82cd81c4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 33.17569999489933,
+          "trace_id": "bench-e86c2374-3b43-4e48-acbd-0ea8d3cbf6fc",
+          "session_id": "f99e7678-4ace-4dfc-bae7-3446c2081f9f",
+          "task_id": "d164b132-bf62-48c9-801e-087d929f4fc7",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.166399945504963,
+          "trace_id": "bench-67612382-32bb-47d1-934c-666cb767f320",
+          "session_id": "89cbd10f-f050-4bdf-82d7-4ed1fd48e4d9",
+          "task_id": "1f092ca0-e449-4ae0-8a19-6de601f83a59",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 32.283700071275234,
+          "trace_id": "bench-49f7c393-1128-4d7d-a4e8-d4dbe3205d98",
+          "session_id": "943cb01b-4aeb-4391-a7a8-371135bc5204",
+          "task_id": "0b55b59c-cdb6-4f90-9a45-8a63ffc28ca4",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 35.959400003775954,
+          "trace_id": "bench-fb55f58d-1701-4832-a7ef-8b73f8f84dbe",
+          "session_id": "8f4116b0-9cbb-4567-b86f-c960d29fd639",
+          "task_id": "7b15c5a2-764b-4a25-9c02-5956722502ab",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 38.34410000126809,
+          "trace_id": "bench-a422dcca-1e41-48ff-9c83-942bdbab2b9c",
+          "session_id": "06763d36-7d72-4742-8694-9a21d7dc0026",
+          "task_id": "47fad02b-6d46-42cd-89af-4d3a9b07a365",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 34.193099942058325,
+          "trace_id": "bench-d6b1dde9-e18b-472c-90e6-67a9191f00de",
+          "session_id": "a22ee9be-cf02-40c8-a0a1-1d1d8c31fa26",
+          "task_id": "bac89a20-3d9e-479a-b855-7d8d473edce8",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 25.487000006251037,
+          "trace_id": "bench-a181583d-ea5b-47e9-81e9-e8652a0bd978",
+          "session_id": "ee2c169c-e535-41a3-a546-4eb0e0dac27e",
+          "task_id": "31d2acc4-e529-42cd-98b6-346833c59dc7",
+          "status": "accepted"
+        },
+        {
+          "latency_ms": 31.918599968776107,
+          "trace_id": "bench-63eea580-5291-41b1-a1b4-e65672f4c024",
+          "session_id": "c13042f2-620a-4e4a-a807-2e5b60054863",
+          "task_id": "4478c6ea-f226-488c-8c07-f4b9617376ad",
+          "status": "accepted"
+        }
+      ]
+    },
+    "throughput_by_concurrency": [
+      {
+        "concurrency": 1,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "elapsed_s": 1.525,
+        "rps": 32.8,
+        "count": 50,
+        "mean_ms": 30.16,
+        "p50_ms": 29.01,
+        "p95_ms": 53.85,
+        "p99_ms": 64.4,
+        "min_ms": 14.78,
+        "max_ms": 70.89,
+        "std_ms": 12.22,
+        "raw": [
+          {
+            "latency_ms": 20.442000008188188,
+            "trace_id": "bench-5ba983bb-8963-4155-bb06-0f2f41f60083",
+            "session_id": "a2872c0d-d2a9-468d-825f-19d406f01334",
+            "task_id": "20f34399-e6ed-46c5-a2e2-7c75d8f8fc56",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 27.4156000232324,
+            "trace_id": "bench-0141c353-c190-4b24-afba-42d908f1f134",
+            "session_id": "167f1ba2-cab4-48f6-8452-34f8dfeec9cd",
+            "task_id": "0aacec0a-d375-45a8-a34b-9a01e5ad311a",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 18.980199936777353,
+            "trace_id": "bench-f61ef632-3aaa-4bb3-8e73-da6b777210de",
+            "session_id": "a4b602b2-6401-4076-9500-71a8afb7e1c5",
+            "task_id": "7698f81a-21a3-46ec-b9cc-70cd1ca0a693",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 14.779600081965327,
+            "trace_id": "bench-b14aec4f-bf23-44fc-98d9-bdec4040b76f",
+            "session_id": "a20efb3e-e969-4f92-8ac6-d1440314b297",
+            "task_id": "eb071fde-e6dc-449c-861d-908327fe6369",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 16.46489999257028,
+            "trace_id": "bench-b1c2fe0c-696c-457b-ac36-760e7272ecbc",
+            "session_id": "e9a073ee-0562-49da-a188-ae501ce77d1b",
+            "task_id": "f37b5a55-8e6e-49ba-a056-42fa15f7b08c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 28.407300007529557,
+            "trace_id": "bench-00cc27d4-8040-4c4a-bd40-550cdd22fa7f",
+            "session_id": "17f2cdd4-1d8c-4845-bab1-52a366253b9e",
+            "task_id": "200546e3-1613-4a4a-95d0-8657f3f0bebf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 20.929499994963408,
+            "trace_id": "bench-5ac699f0-9331-416c-aab5-4a1fc55e2646",
+            "session_id": "30e729a9-548b-43ba-b915-4c5495fd7206",
+            "task_id": "d2433d76-416b-457d-a8e8-8542b7740e32",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 22.601399919949472,
+            "trace_id": "bench-3a486d21-6433-474f-94b6-fb673e846f47",
+            "session_id": "2eeaed65-c8ce-41c7-9693-fec4cfdafa39",
+            "task_id": "ccd0cd66-f6ea-4e3c-bfda-6137cdde5462",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 19.728400046005845,
+            "trace_id": "bench-e0207fb8-5965-47ef-bea1-95fb095510ee",
+            "session_id": "0f4568a6-3ddb-41d0-a8cb-07f5fac7fdc9",
+            "task_id": "c9c488fd-7a66-47f3-a503-d01ba5e72017",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 19.140299991704524,
+            "trace_id": "bench-b0ab72fa-2929-465f-b210-84b7983285a5",
+            "session_id": "98387a84-7a2e-4544-8be2-975179a162b1",
+            "task_id": "3c082153-836e-425b-9162-cc866b4874a5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 34.630100009962916,
+            "trace_id": "bench-fc52b4d5-1e3c-4f77-b18f-0c6e24f72c0f",
+            "session_id": "c6be8342-115a-4356-af4b-7112d72099f0",
+            "task_id": "8c859d30-1457-4673-b712-6bc0cedd6547",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 39.92909996304661,
+            "trace_id": "bench-68edb843-a3c9-419e-bd59-91d3e73343ac",
+            "session_id": "48e98e9f-4abc-4cca-ad86-be54fc8ed2c7",
+            "task_id": "de13ae29-4924-437d-a72c-0bf9f4c9ee30",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 39.13970000576228,
+            "trace_id": "bench-511ffb6a-c5e5-4e18-b48a-bf6d5125589e",
+            "session_id": "940ffa1f-3000-4015-9cab-b7de7f60b20e",
+            "task_id": "7d9b0ad9-129d-4f7e-a630-d147f3ff909d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 24.89540004171431,
+            "trace_id": "bench-91eb694f-0537-4368-9eef-f8927819faf9",
+            "session_id": "ab0c7f2a-0cab-425c-bfd2-7761ed5e444e",
+            "task_id": "f3b2e6c4-7840-48f0-b35c-dceff55d9cdf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.742900096811354,
+            "trace_id": "bench-6db23745-5662-4a03-9e97-d3be388468c4",
+            "session_id": "417f63db-9f4a-4ff6-8043-09fe8a617335",
+            "task_id": "248fc8b8-50f3-4388-b3d7-6eabd77621cc",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 17.97050004824996,
+            "trace_id": "bench-2e152dd2-5b40-45f7-bbbc-92769998d4a4",
+            "session_id": "26b59d9c-06b7-49ea-953a-1754db756b23",
+            "task_id": "35c1f44c-4c57-44a9-880f-2053ae0e1f92",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 19.74229991901666,
+            "trace_id": "bench-7dfd563c-8ec8-421a-9393-9e33f64afb1c",
+            "session_id": "275e3ba1-293f-4c01-840e-c6567f81f823",
+            "task_id": "0c8a49ff-4694-48a7-9a36-02c5d8d271f7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 16.50969998445362,
+            "trace_id": "bench-f0ac9e3e-4892-4ada-b7f6-6296aec77d2f",
+            "session_id": "ef7fe238-4522-47ac-9b52-3ebf19d317b4",
+            "task_id": "bd6d3f72-3bbf-4081-a410-da1264d96a96",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 16.012900043278933,
+            "trace_id": "bench-f0972f77-3a18-45fb-bdda-3a128da3c230",
+            "session_id": "ad301043-635a-4979-8408-8d24db5ba37f",
+            "task_id": "9b176bc0-875e-43cd-af48-7ba011fc4dd6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 43.623800040222704,
+            "trace_id": "bench-0720919e-08fb-4fb5-a453-9659ca8c45a3",
+            "session_id": "3cb418f4-4eef-47b1-9d96-1bb3363a6c6a",
+            "task_id": "de58ca30-040f-4f48-80b7-c0a1941997e3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 37.36469999421388,
+            "trace_id": "bench-ab0691f7-11ec-4870-b124-e05f9b09f664",
+            "session_id": "65bd7f11-443e-47f3-9dc8-3ecc8031dd61",
+            "task_id": "0c4b4dda-3555-4d48-8f20-7840ae59a174",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.46339999511838,
+            "trace_id": "bench-594f4e7d-9838-4181-a0ea-7e3297d17fab",
+            "session_id": "46a9b8ec-fb56-4605-8874-bc6a0e40712e",
+            "task_id": "3141b887-dac2-4b02-be86-068c50ea0194",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 48.56080003082752,
+            "trace_id": "bench-338e63ca-28a1-48cc-9a09-193ab0bdf740",
+            "session_id": "c58bd75e-5260-427a-a525-825ece2ccbc1",
+            "task_id": "45b5b7db-d18a-4ed4-b8d9-7f2f4864afad",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 21.202299976721406,
+            "trace_id": "bench-7519f771-2fd5-45aa-8d7a-52b976338704",
+            "session_id": "4971b919-f114-4719-bace-f1e3bcdccc5d",
+            "task_id": "eca7ff04-3398-426c-bbfc-c1d74c301d78",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 27.38310000859201,
+            "trace_id": "bench-b9364b48-d42b-48e9-bfd1-0f941986254b",
+            "session_id": "f3e1b5c5-ba70-4f65-ba85-90856b270ba0",
+            "task_id": "bf20c09c-12c1-44ac-a997-2e140d4cd4f8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 23.506299941800535,
+            "trace_id": "bench-ca16c63f-1a00-4dbf-9e3a-215265b213c7",
+            "session_id": "ec1ccc4b-066d-4b5c-b50c-0540f75b63ad",
+            "task_id": "6a191661-5207-43c3-90a7-8b34366eeb36",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 34.74659996572882,
+            "trace_id": "bench-269e1fbd-ed2a-45f6-818c-3df95ee567d3",
+            "session_id": "ea62c9f9-2da6-46a4-a9cf-150603b73f0e",
+            "task_id": "f5e6149c-0129-46a4-ba7e-18e5fb61529f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 37.42029995191842,
+            "trace_id": "bench-3bbb36a7-ebc5-4d6a-af75-85c64bdd2596",
+            "session_id": "b9afeeb2-0673-4646-acbc-ba20acdc3d7d",
+            "task_id": "defbec51-f7f1-4be2-8a80-cfa9169c3226",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.108599923551083,
+            "trace_id": "bench-8667170f-6b6e-4974-8007-4b3bf63815a4",
+            "session_id": "6fcc9ac3-1eb8-47b0-8162-41e01b65a6d0",
+            "task_id": "a760bc6c-dc76-4afe-a027-f1ab44e828dd",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 32.568000024184585,
+            "trace_id": "bench-72d1e3da-c8e8-4e0d-b76d-da2e00d17393",
+            "session_id": "e1ec3560-eeb1-4ed2-8a53-5755a4d46408",
+            "task_id": "6c0efccf-a7d0-48f2-944d-cc156fe6514c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.793999951332808,
+            "trace_id": "bench-001db479-0561-4643-90fe-c543e8107e4e",
+            "session_id": "fd8fc454-5295-4e31-b634-4a708c3abb43",
+            "task_id": "4ce34f25-2a57-4e6b-8038-272ff45f02e7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 29.658100102096796,
+            "trace_id": "bench-d27616f3-7201-4db6-bfb1-f92a5dbac2c0",
+            "session_id": "fe456c9f-440a-43d9-a505-f577da35dbe8",
+            "task_id": "57f028d4-ffd6-4820-9d25-5f9c2b6c57ca",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 29.62180005852133,
+            "trace_id": "bench-9b031b71-00b5-48ed-8389-77c62c7c0ba0",
+            "session_id": "3694a744-4406-4aa1-b135-29b32b415897",
+            "task_id": "90a1678d-3246-4690-aa69-8ac3d0529e3b",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 33.48600002937019,
+            "trace_id": "bench-20916fea-90ce-40c5-b895-05f60adb15d9",
+            "session_id": "e0d822b8-1b92-4704-930c-2cd34d908fb4",
+            "task_id": "48fa957a-0f73-45b9-bfa2-2688d8884870",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 41.65050003211945,
+            "trace_id": "bench-d295c7a5-14e3-4e1f-9fd5-df8a35696689",
+            "session_id": "ff0ec3e9-515e-4395-95b3-e372fbf6bec1",
+            "task_id": "3fe30e00-17f7-4e2a-8353-52ebbb2d24a7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 45.93369993381202,
+            "trace_id": "bench-2db9570d-017c-48a2-97f6-321e520cc9cd",
+            "session_id": "807f507b-aec3-4922-901e-e42d2e0e7921",
+            "task_id": "9a2ef32a-526a-452d-882c-07636c5b462c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 57.64200002886355,
+            "trace_id": "bench-260513b7-d47c-42c4-a1a1-8e391e9e2c9d",
+            "session_id": "cd151fa1-9f12-4c03-863b-30a69100e383",
+            "task_id": "5180d94b-49bc-4200-be1b-a3a2593a6235",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 53.95289999432862,
+            "trace_id": "bench-69cea82a-2444-4c89-93bc-41e24fa15e0e",
+            "session_id": "67afe7da-d7e9-4ce6-a996-9a638754797a",
+            "task_id": "e717618c-f6b5-4eda-a5f9-7d0078a9638d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 70.89339999947697,
+            "trace_id": "bench-31aae0e4-63a8-4721-8086-675da68534cc",
+            "session_id": "e19d18e5-21ee-4564-ad9d-df81775df52e",
+            "task_id": "2828b8ed-23b7-4462-bed5-ee57a5da71a3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 33.94370002206415,
+            "trace_id": "bench-bd29e6c5-2aee-4769-943e-ba2c32456f01",
+            "session_id": "fde7c894-e63a-4cd3-8f13-ac9894919f27",
+            "task_id": "972ed06c-fc05-47c9-b534-7be4bd272842",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 53.71989996638149,
+            "trace_id": "bench-895bb470-960d-4677-9b9e-7d95a0a196ff",
+            "session_id": "d56e79c0-ea45-4863-a5e4-02a244bbc7d9",
+            "task_id": "6bca47fd-4c99-4ee4-adf9-0e27e09f3bf7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 37.58880007080734,
+            "trace_id": "bench-e67c7f70-d6d5-4b7d-ab01-65edb9c54a46",
+            "session_id": "cb6619fd-f3de-4f31-a32e-3d27a2afd863",
+            "task_id": "f4fa3179-2153-458a-a2fd-2d9eff862db1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 25.059600011445582,
+            "trace_id": "bench-bc3a4612-23aa-4be4-b849-aded0c794dee",
+            "session_id": "7a6aed4f-38d7-4218-8661-44c82d9bb9ec",
+            "task_id": "21e41d02-e43b-418a-8c98-bf9e4b809169",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 25.374599965289235,
+            "trace_id": "bench-4206ac62-3114-4515-b634-2d3d1950ad28",
+            "session_id": "4963ca38-9a5b-49b9-8ed5-0cb3f0b88faa",
+            "task_id": "8f5db0a2-301e-485f-8369-7ae3ff9cefe1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.74149996973574,
+            "trace_id": "bench-1cea422d-8c61-40f7-8c03-7e7b4d7d4144",
+            "session_id": "0b234b92-d255-4dfd-a2df-62604b82b317",
+            "task_id": "8f085511-08fa-4473-9aad-fb81984b13b8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 21.148100029677153,
+            "trace_id": "bench-bcc7c8fe-d07b-4261-bb37-4e4003c72a27",
+            "session_id": "bd8548fc-89db-4a9b-8652-5c910b84a19f",
+            "task_id": "4ef3473a-d485-40f4-928d-621d90dd2d61",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 18.695299979299307,
+            "trace_id": "bench-587d464f-e9a3-487b-9a65-5568afd201df",
+            "session_id": "49389c10-cb56-41a1-ad5b-94210dfe650a",
+            "task_id": "290c7c5d-8d9f-416b-96bc-934fc720df0c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 16.471700044348836,
+            "trace_id": "bench-e2918766-8747-4c6e-81c4-a4cc4da81d9f",
+            "session_id": "0bb6b522-ecb0-43a8-af32-3aada3b34166",
+            "task_id": "39c0b3c1-1301-4bbf-8101-50ba1606cea7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 16.921999980695546,
+            "trace_id": "bench-fa40bdf8-1f0a-4d50-9ae4-b95a934539f0",
+            "session_id": "552eb08f-0820-44c0-98c0-98450a499168",
+            "task_id": "249f8fd0-76af-4f56-8dc2-b186ddda75b7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 17.234799917787313,
+            "trace_id": "bench-4d8c7cd1-46ca-4919-a8e7-fdc226d09fb3",
+            "session_id": "0a60709a-565b-43d1-b6e1-d8d9ab65b4fd",
+            "task_id": "f9291a18-760f-460f-88ac-d18dd54160c6",
+            "status": "accepted"
+          }
+        ]
+      },
+      {
+        "concurrency": 2,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "elapsed_s": 1.106,
+        "rps": 45.19,
+        "count": 50,
+        "mean_ms": 42.89,
+        "p50_ms": 31.63,
+        "p95_ms": 92.19,
+        "p99_ms": 98.71,
+        "min_ms": 22.52,
+        "max_ms": 98.76,
+        "std_ms": 21.59,
+        "raw": [
+          {
+            "latency_ms": 66.85429997742176,
+            "trace_id": "bench-6c64a9df-e0cc-4805-918a-ece2b5e22b39",
+            "session_id": "284daa28-b9eb-437b-a131-2738885f8b4d",
+            "task_id": "adbaa7e7-64d5-4a15-b073-10257c7e8c2f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 66.14239991176873,
+            "trace_id": "bench-108fbd82-a942-4f2c-beaa-84d139b65282",
+            "session_id": "b64ecb1f-eb3d-4bc3-9f7b-bc221de2930d",
+            "task_id": "6b61c34c-59d5-4067-acc0-da1e98e7b950",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 74.79690003674477,
+            "trace_id": "bench-1d4289b1-0a79-4a72-8c1e-c6b43e2562d7",
+            "session_id": "539eaf03-7660-405a-88af-c132e9bbbf39",
+            "task_id": "c3a729e6-5f5d-46f6-aa21-f0de372788ce",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 83.61620001960546,
+            "trace_id": "bench-c7d74bd3-70bd-40cc-b8b4-1999e8dace3d",
+            "session_id": "c00690af-46c3-4463-8fd7-9f1239f9034a",
+            "task_id": "afa4170b-f911-46ce-aff6-b86a01060daf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 91.86089993454516,
+            "trace_id": "bench-6d7300cd-dd13-4aad-bdff-be546b5e9c71",
+            "session_id": "8c535502-e2b5-464f-917e-588d27f4372e",
+            "task_id": "4813f12b-cfdc-49d7-94c3-7c835f161002",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 92.46219997294247,
+            "trace_id": "bench-e3590010-ca0c-41c7-a17b-79ce841e8ee4",
+            "session_id": "d22098a7-c949-48f3-a78e-ff6df147f53f",
+            "task_id": "52a098c1-9114-4434-b9d9-c9b27fcf7789",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 98.76429999712855,
+            "trace_id": "bench-faa3fa0f-f12d-4a77-a316-c142851a0ce1",
+            "session_id": "9deb1e90-b161-45d8-ad19-749c761955d7",
+            "task_id": "8ebf363d-dcf5-46fc-a7f5-3b93dc14faea",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 98.6552000977099,
+            "trace_id": "bench-4cbb4b23-0188-45fc-9312-f7fe90181707",
+            "session_id": "dca459df-dcc0-40db-bffe-93f3d43d5621",
+            "task_id": "e0cd4743-e706-47bb-9a3f-1e9618de6bfa",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.89910006895661,
+            "trace_id": "bench-22e2d08a-264b-4e93-a53e-396b89e6ece6",
+            "session_id": "b919d646-d2df-44ec-b797-72e09958886e",
+            "task_id": "d8ed85c4-6c9e-443c-8649-4dbc5aa3ecd0",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.45650007482618,
+            "trace_id": "bench-45bde20d-d78c-479a-8e7c-22c33f20e32b",
+            "session_id": "0d8612cf-fec5-449d-9b90-945522e25ca3",
+            "task_id": "36c763ec-b710-4453-9c0b-ff6ef36faf2f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 55.484000011347234,
+            "trace_id": "bench-c0c82909-4b45-4377-951d-1cfb29d92b55",
+            "session_id": "f084cfdb-4a92-4b2d-a2d2-ff248e524c79",
+            "task_id": "2eb46e0f-4e99-4ea8-bd2d-744a26707626",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 55.73630006983876,
+            "trace_id": "bench-5abab605-3a1c-4e33-a87c-59becfeb8ae2",
+            "session_id": "e72c8b93-e4e1-4adf-93b6-fff3f6eb3e48",
+            "task_id": "4d63d5cd-eb1e-4127-ba69-631fff013c72",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 49.7005000943318,
+            "trace_id": "bench-0367586d-a7d5-44df-9b5c-6fd50d72f5f3",
+            "session_id": "0e823e8f-3229-4780-973f-47f830bb28aa",
+            "task_id": "aad0f2d5-cc63-4704-80e9-393a0312d933",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 50.26210006326437,
+            "trace_id": "bench-841e58e5-307d-48a9-8974-ace8c90d055b",
+            "session_id": "dfdf3160-de82-4fe1-89de-63ff77964bc6",
+            "task_id": "00613477-89ea-4ec4-ad4e-f5d051c839d9",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 38.88200002256781,
+            "trace_id": "bench-e9ba719c-a688-4c75-b030-21e52c2af98f",
+            "session_id": "c5c84890-07e4-470b-ba33-0d3aa19bdc6a",
+            "task_id": "0cc302e2-448a-484a-a78f-f5f8a56f482e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 38.14520000014454,
+            "trace_id": "bench-01cb522f-b863-45f4-81fe-c28617912848",
+            "session_id": "9b37e133-ba04-40e1-b408-034b42c7b228",
+            "task_id": "8881cde6-8416-4ff5-856a-2d71b2a09f45",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 27.308700024150312,
+            "trace_id": "bench-51cd942b-fc07-40af-9ca6-0d20aa03b5aa",
+            "session_id": "5540631f-966f-4848-bc58-2b2c49283cda",
+            "task_id": "0873963d-fd24-4692-af4d-1b5919a62fc5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 26.887799962423742,
+            "trace_id": "bench-527d7d28-a663-4571-a123-ef7af0170ac7",
+            "session_id": "156e1780-d48d-4040-81f8-97d15df357ed",
+            "task_id": "9260390e-f27e-4565-8614-7c4a5dcd042b",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 29.09719990566373,
+            "trace_id": "bench-4cc791da-0a79-4c64-8943-8e165986d831",
+            "session_id": "ec568a86-2edf-4969-ac82-1093bdf68dec",
+            "task_id": "a3881a08-a1d2-4043-8fce-32b4f32b8bb3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 28.9769999217242,
+            "trace_id": "bench-7e7bce9f-f818-4880-bd4d-c7d8eca18d38",
+            "session_id": "64814524-8d57-4614-b265-260738e01f4b",
+            "task_id": "604c7901-a1b0-4761-9d12-7e14b39c5de6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 26.254999917000532,
+            "trace_id": "bench-da42c23e-4d67-453c-981c-b5d77cf5642d",
+            "session_id": "a153140a-7e99-4b18-8004-3b67fc32ebe2",
+            "task_id": "26c1f063-fe22-4f5d-81bb-92a40438aba2",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 26.056099915876985,
+            "trace_id": "bench-43217a8b-c34a-4d0d-8ebd-010e5d9c107b",
+            "session_id": "006d03eb-4dbe-41df-ad4d-9efa4f844dee",
+            "task_id": "f8464b71-265c-45e9-90bd-b10ab8c73cb5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 43.610300053842366,
+            "trace_id": "bench-20087282-be93-49dc-aa88-71be3490472e",
+            "session_id": "81bdaa23-a0d2-45a6-9045-b1d3429636c6",
+            "task_id": "1074b9e2-b7c7-4a6d-b6e0-cee640ea3a81",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 43.22860005777329,
+            "trace_id": "bench-419c70b8-b2ae-4123-b994-f09ab24056d0",
+            "session_id": "50cdaccd-23c1-4f6e-987a-eaca6901a990",
+            "task_id": "9d7f3b19-73d5-4a54-9baa-7502829b0d72",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 35.3571999585256,
+            "trace_id": "bench-e8b5f8bf-5783-4985-98e4-dd202bbbca9d",
+            "session_id": "89fa731f-8bd4-4bf4-b366-044dc3e51cdf",
+            "task_id": "cb194085-23cc-4017-a9e8-1bb9e3489eff",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 34.486900083720684,
+            "trace_id": "bench-cb4c3c4f-9f55-4c35-a356-d0eda432b113",
+            "session_id": "2ce59596-0860-4029-a912-49e29e86839a",
+            "task_id": "ea7e31b7-0a66-44df-8466-474f194bc8d1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.3315000385046,
+            "trace_id": "bench-deb54a8d-2984-46f3-881e-50a1da8e1911",
+            "session_id": "e9e033e1-b7e3-46cd-983a-9e7ee7183f10",
+            "task_id": "496e68bf-2ef9-48aa-b95d-3f2778e5d2fe",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.069700024090707,
+            "trace_id": "bench-18ce14a7-b27e-4822-a2c6-031bf80c258b",
+            "session_id": "ff18812e-8aed-41f4-b5de-3b8311563ee7",
+            "task_id": "b3850209-a741-483c-a59e-7cbb08324a09",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 27.30019995942712,
+            "trace_id": "bench-6e581194-e7d1-446d-b7b4-4d007b9a8c10",
+            "session_id": "012f0609-8084-444a-a938-d3bef18a1ccc",
+            "task_id": "0ce4aff5-55fc-4f03-ae4e-1100a2857a98",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 26.993000064976513,
+            "trace_id": "bench-c443a455-d8ea-4237-8a8a-c320c7aaeb35",
+            "session_id": "6b943a6d-b728-4fd7-9472-06b0b1e41184",
+            "task_id": "a30eb2ef-e440-4f65-a551-0a403caf9fbe",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 22.645600023679435,
+            "trace_id": "bench-47cffb88-2d84-4a6d-a595-83d6df6b1d81",
+            "session_id": "13e90e9e-1bf7-48ff-8118-68a3029f5c39",
+            "task_id": "f00af9b9-9bdd-427d-8895-a65b4082cc14",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 22.520800004713237,
+            "trace_id": "bench-d0483047-6b3e-40ab-aa69-521fa1a4d54a",
+            "session_id": "b52d2b56-16a8-4d1b-bbb2-67bb19f6101c",
+            "task_id": "c6a77544-7196-4236-8ab5-4f595c9015fd",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 29.482999932952225,
+            "trace_id": "bench-8c77ac43-385e-40f9-a2bb-7703c6962267",
+            "session_id": "952c898c-d4c4-441d-8875-2f7264e2524c",
+            "task_id": "4cda36ea-0e20-4fda-b4f5-3bbbb1e42106",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 29.396099969744682,
+            "trace_id": "bench-36f5dc8d-ba24-4603-8261-8d470b66820e",
+            "session_id": "d2ebd619-9cc1-40c4-bd4d-a762292f6492",
+            "task_id": "8de2d851-6ad8-4bad-a782-9d2b6dd55fd3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 22.981499903835356,
+            "trace_id": "bench-ebcf761a-ade9-46e7-88e0-770a9920d79d",
+            "session_id": "c5a58d9b-b5fd-4b89-84e0-c0535959d755",
+            "task_id": "82688c20-84da-4f49-b1b4-8c054558df00",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 22.87009998690337,
+            "trace_id": "bench-00718965-ce83-4fd3-88ad-996aaafac169",
+            "session_id": "c804f23f-cd90-4678-8986-08b0202a40e4",
+            "task_id": "f050e74e-89b2-45bf-b7e4-efeef2ddb487",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.78749997075647,
+            "trace_id": "bench-68b9abb2-6199-4a55-9077-66d3e2ff9c98",
+            "session_id": "9bdc4c17-121a-4fc2-bb8b-37436783fd61",
+            "task_id": "29dcb127-967e-4a1e-ae47-791bdc75a9f8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.428300029598176,
+            "trace_id": "bench-47571d98-48d0-419c-9c0d-11f3cc5d32a2",
+            "session_id": "c58a08cd-7504-4c8f-8889-7df34f61c0ba",
+            "task_id": "3e86cafb-56a9-4e66-9a71-1aa017f690c2",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.711700023151934,
+            "trace_id": "bench-185dbbaf-781a-4457-8a1f-95b2477fedcc",
+            "session_id": "1e7b986e-ecf1-40e9-a4f0-20e8e3fdc667",
+            "task_id": "635c2c66-c48a-4699-b268-905b3c8f0cf6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.544600031338632,
+            "trace_id": "bench-2afe72dd-0fe1-4e01-929c-aa2d30c71281",
+            "session_id": "0b7375c5-cbe6-4c5e-9bc9-92549f8ac108",
+            "task_id": "70fd916c-d633-48d3-9ecb-289ff7f3f7eb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 35.35710007417947,
+            "trace_id": "bench-70d8bab0-bf5b-4259-bcc3-6a0cb60d8a8f",
+            "session_id": "2b98fad8-886c-45ed-b9cc-d89e9425dc93",
+            "task_id": "d78e062f-6040-46ba-bf25-04fee9a2ef26",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 36.129900021478534,
+            "trace_id": "bench-69943af2-ba47-451b-a9eb-145376c66c82",
+            "session_id": "8109575d-f96a-4a1f-9767-24ef60b862a3",
+            "task_id": "9c94db9e-7af2-47e2-8db6-98022ab34a10",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 28.70739996433258,
+            "trace_id": "bench-448a0277-3f71-4f8f-8893-610dd4799d99",
+            "session_id": "6cb7cb8c-1aaa-46bb-a148-5fc8eb9712a8",
+            "task_id": "fbd8e4f7-9889-418c-ab3c-0f2a94bd02e1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 28.51939992979169,
+            "trace_id": "bench-8d328b53-dbe0-4f62-b2ad-069b455c8e59",
+            "session_id": "51845536-b6f3-4785-9540-1f7729042456",
+            "task_id": "dfd50c32-0513-4558-80fd-c972796a9630",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 35.729700000956655,
+            "trace_id": "bench-40c495cc-cc98-41d9-888a-abceb46bfb6d",
+            "session_id": "a6a1d6a9-a275-4cab-8dc6-c772955c3eea",
+            "task_id": "05cfceac-781a-4aba-8972-8e990ce680aa",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 35.91900004539639,
+            "trace_id": "bench-9dd5ab3a-ab9f-4a03-b124-33c3500b3f7b",
+            "session_id": "acc6071b-a4a0-4a50-bdfc-f6e4c7b4061c",
+            "task_id": "0d7a32d2-20ff-4bb9-9de9-bf654918308e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.887600034475327,
+            "trace_id": "bench-abaae83f-0c16-44bd-9218-cfb841918929",
+            "session_id": "ba94afdc-e898-43a5-af12-f122bf06e0fe",
+            "task_id": "9e63345c-23fa-4351-843a-9aeb81c6e6f5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.779500026255846,
+            "trace_id": "bench-f600b4b8-460a-4d8e-96a4-dcd747d63339",
+            "session_id": "b64f9a37-dd98-4f41-ae2e-80ee3e789b08",
+            "task_id": "6efa2488-fb24-4c6a-96e2-350235b154e6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 31.203499995172024,
+            "trace_id": "bench-293d5818-d15d-4539-b56c-565217037e30",
+            "session_id": "0d34c31e-fec1-45c4-9ec0-00df316700c4",
+            "task_id": "107da078-2032-4b2c-8ca1-3da31fd62167",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 30.449100071564317,
+            "trace_id": "bench-13c719f7-6d3e-4cf4-b63b-309c600302cf",
+            "session_id": "11f6bad4-f476-418d-86e0-cb5b390aaf47",
+            "task_id": "64b2c313-a91e-4203-89e6-c1db78855ac0",
+            "status": "accepted"
+          }
+        ]
+      },
+      {
+        "concurrency": 5,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "elapsed_s": 1.097,
+        "rps": 45.6,
+        "count": 50,
+        "mean_ms": 105.5,
+        "p50_ms": 80.77,
+        "p95_ms": 287.71,
+        "p99_ms": 290.05,
+        "min_ms": 73.03,
+        "max_ms": 292.0,
+        "std_ms": 61.95,
+        "raw": [
+          {
+            "latency_ms": 74.07339999917895,
+            "trace_id": "bench-ad33bfa5-42a9-45ed-bb38-ccb4deb22ec2",
+            "session_id": "c753a3a8-e4f8-4d89-bbf2-f89dd3f803f1",
+            "task_id": "a45bb241-5e2c-4788-983a-6a1af23e3983",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.66850005928427,
+            "trace_id": "bench-d41f7bfb-fba4-440d-96d3-6e04578e35d6",
+            "session_id": "9f5da378-0600-4394-a2ef-d57c5f1a873d",
+            "task_id": "be8b2f7a-b78a-48dc-8ead-4c0f7b9ec6a2",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.21459997911006,
+            "trace_id": "bench-31e6682c-6b50-4872-85fb-938cb13e291b",
+            "session_id": "cb3f479e-2536-49cb-ab75-a1eb3daf74e5",
+            "task_id": "80a8113a-311d-4e86-b302-324c8ec288a4",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.02850007545203,
+            "trace_id": "bench-cb51598c-24c3-4143-b687-776cf5bdebd4",
+            "session_id": "cfbe9254-be91-4d1c-833a-c51e2f65d3b5",
+            "task_id": "bf9817cc-6ca1-4c9b-bfa6-4c4f43930134",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 73.07530008256435,
+            "trace_id": "bench-4dbe60c5-0e2c-45c7-bba3-ae55b1ec0500",
+            "session_id": "b9496ee5-2f31-4bf3-bd1c-1ea246433fbb",
+            "task_id": "99e72eee-8687-410f-ad04-0ce8814edcbf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.76609997078776,
+            "trace_id": "bench-be269734-6cd0-478c-bce5-6cf11daee73e",
+            "session_id": "203e80fd-064d-41b4-bd2f-5814b5e1b2d7",
+            "task_id": "88d792ec-9bab-4a51-b2f7-eca2fb4f1670",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.78200009185821,
+            "trace_id": "bench-f8851f04-5eaf-4f1a-a604-ae24249aab1a",
+            "session_id": "0612114d-3853-4744-b02c-2cf1bf8f14ff",
+            "task_id": "a578986c-5d17-41e4-b923-949b53847daf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.95289999619126,
+            "trace_id": "bench-ede461de-e599-4118-ad05-99e6a82cb741",
+            "session_id": "f10a97d9-af5d-4ea5-8788-545c627adada",
+            "task_id": "00bec269-34ef-4139-9dc6-e44ce6814c47",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.94589994288981,
+            "trace_id": "bench-9c969444-81cc-4efa-97d1-cabd8d8ca811",
+            "session_id": "ac965d50-8bf1-443d-a925-5ae37e857f40",
+            "task_id": "d741af2d-2bbb-42b3-b6dc-aa0af9a79ee0",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 81.4802999375388,
+            "trace_id": "bench-8e473a61-9fdc-4950-81a3-08dd096a3153",
+            "session_id": "79c52d41-8043-4aad-8d85-de7b4ab483ae",
+            "task_id": "9e43787d-fb90-4f8a-8ebf-a46138a2ca3c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.58239994291216,
+            "trace_id": "bench-f65ae4da-e3fb-48bf-81b6-1717001c4f86",
+            "session_id": "d3e96684-d46e-45b1-a7fc-a054978631dd",
+            "task_id": "e0ce76a3-0278-4d97-a99c-bd82daba0abb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.24769995547831,
+            "trace_id": "bench-ca039619-c948-4794-9455-dba0a5743db2",
+            "session_id": "3be36bf3-de47-4c2e-9362-84212f84b5ea",
+            "task_id": "69cc7a12-f58f-4980-8eef-4206da42544f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.29479996487498,
+            "trace_id": "bench-8d5958fa-4981-48b7-ad87-a90a0e80f56c",
+            "session_id": "67e0c39e-7f41-456c-9dbd-f7a8ab332474",
+            "task_id": "dc5a5e2b-9bea-4af7-9c45-9dfc952f9db6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 76.99739991221577,
+            "trace_id": "bench-ab709351-48a2-4796-91cc-bd1db737f641",
+            "session_id": "d5a33f15-4ce0-449a-8c7c-2b9bc365b356",
+            "task_id": "567ccda5-eb0f-4f30-8cde-8ee50fd2a15d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.02109997626394,
+            "trace_id": "bench-e4607f38-e2c5-4ef5-8771-97cda6d1c2e2",
+            "session_id": "a9c5b32d-20fa-4cd7-85bc-5177b6667a38",
+            "task_id": "de0b4b7c-1d5d-4a58-aa05-32f8943234bd",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 79.48709989432245,
+            "trace_id": "bench-5ba641a9-0836-4294-9f4b-b385ecd0468e",
+            "session_id": "8d9b5ad2-ce7b-4f2f-82ce-75045471dae2",
+            "task_id": "20f07859-5a15-4089-9707-756fc4f78649",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 79.45049996487796,
+            "trace_id": "bench-07a1a8e4-1b53-4c66-a186-4457546deeff",
+            "session_id": "15acedb2-2906-47b2-b589-b35c96de4e56",
+            "task_id": "49224eb3-f27d-40be-8fe5-a0486a7b95bc",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 79.12509993184358,
+            "trace_id": "bench-7f5c4e21-3a5e-477e-ab23-331265d32dcf",
+            "session_id": "1acd7f4a-0689-43fa-a9ec-63705cf66d34",
+            "task_id": "7fb8b1e5-a1c1-4e60-a410-47b4e060b762",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.86580005288124,
+            "trace_id": "bench-a2cc7383-7567-46af-bec5-efd092cb37d3",
+            "session_id": "8771bd27-97f4-4a5c-8c48-5a9a9b5f01f0",
+            "task_id": "435ec542-04d0-49d2-ae77-62da7b411273",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.88050000090152,
+            "trace_id": "bench-4860ec72-c02b-40c6-ae30-c7cb9a4a2851",
+            "session_id": "ee6d3fd7-c008-41da-8a0a-2ff318c59f46",
+            "task_id": "09004ad4-97f6-438d-a698-c3652fab3880",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.7757000438869,
+            "trace_id": "bench-5d64406e-0b9f-4c0c-855f-640fcc51d217",
+            "session_id": "183bead0-bca4-45de-87ca-547081d36c21",
+            "task_id": "5a20fdd7-89b8-4238-9980-e1828a4e2d62",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 80.33589995466173,
+            "trace_id": "bench-191e825e-f5ba-4604-bf01-91b5040f1372",
+            "session_id": "80d0ac24-998b-4125-a5f5-7ba32e817548",
+            "task_id": "b1bc28b3-b019-403f-938f-21eaa7cdd09c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 79.25150007940829,
+            "trace_id": "bench-ea362fd2-be01-4b7f-a4ee-3d94a038478c",
+            "session_id": "c6a5916a-afb5-40ab-946d-60db8a1abcf9",
+            "task_id": "e9f79acb-e13a-40d1-bfab-d298f9af1502",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.8848000811413,
+            "trace_id": "bench-36bfcd8d-4456-4f1b-a49e-20172e7de70c",
+            "session_id": "134bbb2d-215f-4507-a6d2-b51af88ef439",
+            "task_id": "0ffe0337-7ae9-4ec3-a5a9-8f8876441be1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.45120003912598,
+            "trace_id": "bench-6a7fb094-686f-4620-8a2d-ee57f5f4ba77",
+            "session_id": "ef6c867b-adc3-4b53-9d5f-da6240cc3582",
+            "task_id": "c27eb6dc-5408-4eba-9297-8c8bd2570751",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 84.00090003851801,
+            "trace_id": "bench-ecd443e2-60da-4f25-b9c9-b9a87d8b66ad",
+            "session_id": "8a941d29-a91f-466c-8f9d-29ad3e235d16",
+            "task_id": "a612795d-5c2c-414d-8e33-666a2a132d59",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 84.41400004085153,
+            "trace_id": "bench-20824641-ebe4-470c-90db-3cc277da9da1",
+            "session_id": "a80b6828-613b-4e7d-8b5b-a709b1220bbc",
+            "task_id": "1a01e9da-1f75-4ecb-ba40-2b81656a62bc",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 86.82039997074753,
+            "trace_id": "bench-19fb9a9e-e7d0-4e25-ab38-95468ddd3359",
+            "session_id": "4a3132cd-0317-4565-8e48-ca334274c076",
+            "task_id": "f7564014-d462-402a-991d-66c1d1c35643",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 87.36870007123798,
+            "trace_id": "bench-327eaf24-17db-4a4b-9de4-67a1ab961040",
+            "session_id": "41ce6987-220a-4932-bb30-cd96ed8055db",
+            "task_id": "4a9e39e4-976d-4fbe-a0d2-302ecbeb2adb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 87.21180004067719,
+            "trace_id": "bench-583fac16-fada-4cbb-9c85-4c01089e50ca",
+            "session_id": "0d9654ac-75f1-4946-baa6-2b87c5090e20",
+            "task_id": "f323db5f-59c4-4d72-b406-57da2572ea91",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.08759994804859,
+            "trace_id": "bench-e11f72da-46bf-46e7-9a66-cd932c02ae28",
+            "session_id": "025c8006-cc87-4113-852b-ce9e80fa5fac",
+            "task_id": "0158889d-6f42-40ae-9ad8-9e1e0fe425ea",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.04860000032932,
+            "trace_id": "bench-bc9ca076-71ce-4f38-8222-9409260650f1",
+            "session_id": "14f4a9ab-8cb4-46bf-ac06-93ad36a3abc5",
+            "task_id": "190df08c-7c18-480a-b712-49c6ba53b4ca",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 78.12299998477101,
+            "trace_id": "bench-59e863d8-9312-4974-bca8-1f876baed9f9",
+            "session_id": "7a166879-9f6e-4fa7-99cd-2da82fcd2417",
+            "task_id": "47a2b1dc-f959-483d-b265-732158ce5528",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 77.61369994841516,
+            "trace_id": "bench-d019d4ac-7213-498e-b433-6f59f17a6609",
+            "session_id": "9ce9527d-0152-44cf-ac38-42abc0a77d2a",
+            "task_id": "00729bcd-1427-4a13-afc0-356e2e72a4c6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 76.94250007625669,
+            "trace_id": "bench-30132dca-c451-4e8f-877a-3a99325ff5ee",
+            "session_id": "2f6ec043-0443-4a5d-bd48-ef4ce3e59f5d",
+            "task_id": "d65ec817-1402-4bec-93c3-c5ac9641b8b9",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 106.9371000630781,
+            "trace_id": "bench-72bb4086-5611-4975-9beb-7183bdeb2f41",
+            "session_id": "a5c7fd55-c896-4e70-963c-0301b6033459",
+            "task_id": "054de19a-b914-49fc-8d22-1ce5595e45e3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 106.81749996729195,
+            "trace_id": "bench-f60f1f32-5804-4b33-a3b6-2a438ef64a76",
+            "session_id": "446961ff-82b0-47ce-9482-5733c76ab424",
+            "task_id": "bce850e1-475b-414c-887e-1786eba1925e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 107.98129998147488,
+            "trace_id": "bench-66812955-c622-4742-915d-6072665d1589",
+            "session_id": "a13b481a-529a-4168-af61-339da99ff86e",
+            "task_id": "c079dff5-1f49-437a-a919-e0b522520b5a",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 108.42210007831454,
+            "trace_id": "bench-4c90ad76-deba-45e2-a360-5579e7214fd5",
+            "session_id": "1ced0cda-e9bc-4f57-8efb-834d0b3cad2e",
+            "task_id": "fadce7f3-83b2-4ed2-b1b6-4af589c17f05",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 108.91359997913241,
+            "trace_id": "bench-236ede04-15d3-41c8-8198-1d91ff1d4e79",
+            "session_id": "3ef6664c-3ddf-4825-af43-6e3d504ce800",
+            "task_id": "82a92a16-c77f-46ef-858b-22f3f7956c3f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 292.0049000531435,
+            "trace_id": "bench-fbebf464-4f40-4e48-954c-43b9f3c1e0c1",
+            "session_id": "ef6ad86b-85ea-41f9-9438-5d1e6579e2c1",
+            "task_id": "bd4594dd-dd02-408d-b3a8-7f97ce38e191",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 288.0252000177279,
+            "trace_id": "bench-444bc739-5d76-46ae-8124-f3abd822639c",
+            "session_id": "eaec2483-863b-48e8-80ce-8f101a03c456",
+            "task_id": "c639d387-6e47-4d5d-8bc1-07f9536a0b24",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 288.0141999339685,
+            "trace_id": "bench-40299d6a-3c45-41fe-ae83-d6786c32bc17",
+            "session_id": "b19b239f-9384-4da4-b202-064f7ffc7ab7",
+            "task_id": "20b79a72-2388-4287-a962-a69a7782b1c9",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 287.3407999286428,
+            "trace_id": "bench-90cf979b-7dfe-4a25-b286-ac143e9b8e90",
+            "session_id": "122400ee-744a-47dc-8f70-3e0c624c1935",
+            "task_id": "532a3897-18c4-4eaa-b88d-84d01c316073",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 285.90329992584884,
+            "trace_id": "bench-6e93ef90-c6dc-47bf-abdf-c813a3fe9860",
+            "session_id": "0e0165e1-4141-485b-a755-4028bde606f8",
+            "task_id": "66c1ec35-cc58-43cb-966c-322391580061",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 105.43889994733036,
+            "trace_id": "bench-5dbcddce-6020-4dc7-99ac-2a9754ee8a49",
+            "session_id": "efc0a565-ef11-4d22-86b4-efec833445da",
+            "task_id": "43aadf8f-dbde-43cc-aeed-93bccf62df79",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 105.20610003732145,
+            "trace_id": "bench-d6d5e222-dc78-4969-b317-6d59b7dc27b9",
+            "session_id": "6e56923c-db12-4565-9f76-d6aca634512d",
+            "task_id": "b15bcd18-83c7-4d38-aac8-c5cd3d50d8e5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 105.18329998012632,
+            "trace_id": "bench-b92d5f2b-4af4-41c0-994d-d96777ed2e7d",
+            "session_id": "4c47db64-c1cb-4a31-bc4f-b619516eb82a",
+            "task_id": "eeef14bc-55d6-421f-8f9c-d37a2d12945e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 104.95629999786615,
+            "trace_id": "bench-21e94496-3fae-45a9-9522-056da41eda88",
+            "session_id": "e19d0816-5b06-4f5e-b5c3-0bcb9e9f5354",
+            "task_id": "a3050f6f-9937-4337-99a8-9f76a8aed2ed",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 104.76779995951802,
+            "trace_id": "bench-335d635e-cb92-4ee5-bba2-d93a67488c66",
+            "session_id": "8ff2e9f1-20d1-42a0-8f75-c94455ce68c3",
+            "task_id": "017a53ea-da13-4123-9936-37376df1c1e0",
+            "status": "accepted"
+          }
+        ]
+      },
+      {
+        "concurrency": 10,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "elapsed_s": 0.823,
+        "rps": 60.75,
+        "count": 50,
+        "mean_ms": 157.53,
+        "p50_ms": 157.7,
+        "p95_ms": 185.18,
+        "p99_ms": 185.66,
+        "min_ms": 126.88,
+        "max_ms": 185.67,
+        "std_ms": 22.75,
+        "raw": [
+          {
+            "latency_ms": 160.21230001933873,
+            "trace_id": "bench-c33aec63-bef5-4e6d-b39a-e36c8104af64",
+            "session_id": "43e0add5-3d79-43a7-ac14-2d5761664110",
+            "task_id": "e211344a-01ac-47aa-ae60-8796eab56050",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 160.0482000503689,
+            "trace_id": "bench-6936aa18-0dc4-4c14-9c2d-780c279320f8",
+            "session_id": "b45da828-b1d7-40f1-a06d-c6493fad6486",
+            "task_id": "35c49218-5082-4490-9540-6674c13262c8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 158.62659993581474,
+            "trace_id": "bench-f7c98114-4187-4828-9e19-aca36de294b4",
+            "session_id": "abae3d36-445b-464c-95b6-7f0246edc4cb",
+            "task_id": "5e822439-7fe7-4c64-a710-a41777f484c2",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 158.55559997726232,
+            "trace_id": "bench-33501a79-ecd7-434f-9d6e-f1568cf42c43",
+            "session_id": "77d28cf9-6851-451f-88d8-0dd8c73ce1e7",
+            "task_id": "2e269e53-a6de-4042-96b9-593b579ef08c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 157.98180003184825,
+            "trace_id": "bench-1559c3cd-976f-4484-8c02-cd0c2f28fae5",
+            "session_id": "86b018b4-2e90-49ab-9c4f-d490d014ce24",
+            "task_id": "85d7c1ab-0975-41f7-bde0-b3e82317e0ff",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 157.4231000849977,
+            "trace_id": "bench-d0fe8362-ffc5-4286-83ba-6cc5cb244915",
+            "session_id": "b06394d0-687b-42d1-a769-82512abd5be3",
+            "task_id": "dd8704ad-aa8b-45a2-9e72-f6338338af5c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 157.08390006329864,
+            "trace_id": "bench-15fcfd64-9ca1-4c3c-a211-a5e629b20eca",
+            "session_id": "b52c20b9-d8c6-4ec1-9111-61cec281cdee",
+            "task_id": "c73c2e52-d4bd-49c8-9d26-1895b93ec86d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 156.13850008230656,
+            "trace_id": "bench-3b85eb77-ae7d-44fd-8bad-20f862c95280",
+            "session_id": "ff018fb9-bb34-4626-b720-49eaf7e69c97",
+            "task_id": "45d0d2dd-9b6e-461f-bc77-22562f86e213",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 155.51609999965876,
+            "trace_id": "bench-1aaf982e-80df-4755-a44d-cbb0d695e48d",
+            "session_id": "e32c451e-12d9-45dd-a3f9-939f60ed51cf",
+            "task_id": "aa8bd70c-1f1e-4899-86b8-735f7d35409c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 154.31519993580878,
+            "trace_id": "bench-d8b87dd9-40bd-4299-9cd2-1075b6f1ee44",
+            "session_id": "fe490a81-3798-46e0-a00b-832662859323",
+            "task_id": "01e1b721-b422-43dc-95a0-214372d075b6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 135.25799999479204,
+            "trace_id": "bench-6efbd17a-cc64-488d-9cb0-3ecd3c96a61f",
+            "session_id": "ab2d1848-6499-4fdb-81cc-03e6e3acf820",
+            "task_id": "83fb5f4b-3f6d-4564-9fa6-de058b7709eb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 136.5786000387743,
+            "trace_id": "bench-f3dc0463-5812-4168-8417-7f54a3b3bd12",
+            "session_id": "e002c24f-7213-4132-8779-bee034eade84",
+            "task_id": "3a9688bc-72af-4bbf-8142-6e1020099f12",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 137.09099998231977,
+            "trace_id": "bench-dc3cef54-58cb-452d-8d91-c619be0d2605",
+            "session_id": "e891482f-4520-4862-8108-1f1d71ce6ae5",
+            "task_id": "053fc949-995b-404d-8281-e5da37800ef1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 137.5549000222236,
+            "trace_id": "bench-8745f1f9-aa36-48db-9197-3fea82d733a6",
+            "session_id": "ad08e91e-e59b-4d9a-bc75-0724ede18ed9",
+            "task_id": "7c028546-e0dc-4b4e-9e85-42228d88c273",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 137.55710003897548,
+            "trace_id": "bench-f616dd21-a574-4191-a9a2-f8d0d678f4d5",
+            "session_id": "e6c881a2-f460-49e3-af89-e314fb868d3c",
+            "task_id": "c3871314-41e3-47fd-bfaf-c3b3235a5f12",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 137.62990001123399,
+            "trace_id": "bench-252bda89-4ee0-4ad3-a34f-efac4c351554",
+            "session_id": "c380cbf9-97cd-4c84-95a2-9ab99653f751",
+            "task_id": "acb6787a-a17f-4595-9b46-d6b3559f4f49",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 136.75820000935346,
+            "trace_id": "bench-b39ca598-8892-4888-bd57-ee8dc312d922",
+            "session_id": "9f873729-8cd7-4af3-9143-0a22ba733996",
+            "task_id": "a3ef708d-e4db-4257-b334-6255d88a4470",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 136.83730002958328,
+            "trace_id": "bench-b12d0da9-8013-4fa3-858c-9b2c8a51f8b3",
+            "session_id": "17a0e380-baf9-4caf-b1f5-f4d10eb567dc",
+            "task_id": "d93714be-7bfc-41a5-be74-9317f9a5d667",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 136.70109992381185,
+            "trace_id": "bench-e6ca2098-f7eb-4099-a294-db3dd6caf10c",
+            "session_id": "91f8fca1-f3bf-4c73-a74a-02b29da5ddfe",
+            "task_id": "db2c2999-2ac1-4e17-86e5-ac3840541618",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 136.50130003225058,
+            "trace_id": "bench-1712543a-8965-4f19-8bc1-d7ef90931c91",
+            "session_id": "e9e47a3d-dab9-45b8-8574-41d542b642c7",
+            "task_id": "f77dc27c-f33e-4587-90e1-e144789ede8e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 177.32350004371256,
+            "trace_id": "bench-5d6704fe-90d9-4b5a-adcb-5b96f96426b8",
+            "session_id": "5608abbd-19c9-499f-ac2d-5e72a8dbe1a3",
+            "task_id": "c60a64bb-4eff-4ca8-ba79-e1b6b3ac7781",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 178.31210000440478,
+            "trace_id": "bench-66268491-5730-402b-bb2f-34bbd22363dd",
+            "session_id": "29a522de-bfcc-4422-a92c-9770f1602bf0",
+            "task_id": "b9e613dc-2542-4824-8c49-0f5c83fd2709",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 180.0041999667883,
+            "trace_id": "bench-54a3f624-627d-4f3e-b5b1-713cd0e27944",
+            "session_id": "61d8f8f3-ea6a-4403-b9c2-4e24483cda02",
+            "task_id": "55a96f1c-5b98-4d46-b404-f91dddb0d318",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 181.53049994725734,
+            "trace_id": "bench-c8c081fc-aad3-4fd4-9815-ca45816d7053",
+            "session_id": "121b5c60-d2ea-4587-8553-690a3831717e",
+            "task_id": "9fe5d74e-4aff-4d2f-97a6-6430d93b3e85",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 182.3532999260351,
+            "trace_id": "bench-f9f2c9ec-3acd-4739-b89e-5104e4651ea9",
+            "session_id": "6f7303c1-921c-4296-a10b-bc90cb2864f4",
+            "task_id": "e97973d2-9eaa-4aff-b4c2-a8fdb27663b7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 182.34780000057071,
+            "trace_id": "bench-055df37d-b904-4220-8689-743bebdcc00c",
+            "session_id": "8e6927b7-a0a4-4d04-ab2b-40c6fc244c87",
+            "task_id": "305afb80-a074-4f32-bc47-2a700572f49a",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 182.09579994436353,
+            "trace_id": "bench-e6655260-485a-4485-978f-96d19341772f",
+            "session_id": "79eceaf1-9237-4f79-a102-f6712cc944fe",
+            "task_id": "5a1433e7-85d5-4af5-a2ca-0acd428c90c8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 181.60599994007498,
+            "trace_id": "bench-3baccfe2-c59b-4a6d-9605-490453cc2a55",
+            "session_id": "046497b7-8cae-48bf-a3ef-57d0d2daeb3d",
+            "task_id": "c426e24b-7ad8-4764-a0f3-eb1d24676200",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 181.16299994289875,
+            "trace_id": "bench-b69889ad-8831-4481-aef9-d4628312df17",
+            "session_id": "a450fd21-c0db-4c3e-bcc1-cdd3589a3697",
+            "task_id": "f2948bc1-675c-4410-8d13-3f78276b7aa0",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 180.4689000127837,
+            "trace_id": "bench-d13db82c-4399-4e2a-9f87-d7e948fcbbd5",
+            "session_id": "cb5e2b0a-bce2-4a31-9e82-e63184acc5b7",
+            "task_id": "a2e06825-94f5-496f-a6b4-c72aae79efab",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 185.64619997050613,
+            "trace_id": "bench-d0bddeb8-4d1c-44fc-aa32-aab230f5eb81",
+            "session_id": "d0fbbc99-3b06-4469-82b1-d694125760ea",
+            "task_id": "a282660b-17fc-492f-89a5-5efdcf8d8f81",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 184.75970008876175,
+            "trace_id": "bench-8cf268e0-d78c-4f5a-ba17-9cfb9ef30169",
+            "session_id": "59dd0066-5af1-41c0-a070-2e8e42b480e0",
+            "task_id": "33ecb400-3cfd-436c-9c4f-331d50425b4a",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 185.03149994648993,
+            "trace_id": "bench-0d6255e1-d659-4a0e-9031-7314560a44f3",
+            "session_id": "6673fc79-9f39-4979-a8a5-f9a23b621fbf",
+            "task_id": "26e00ebe-8536-444a-87ac-5a879b5bdb1c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 184.41330001223832,
+            "trace_id": "bench-5bdffed4-25ed-4f20-8987-b2ae28abd66c",
+            "session_id": "a11fe2bf-7096-47c9-aa27-068e57bf0743",
+            "task_id": "4c1cdad9-acfe-433a-b91c-0735d36232ba",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 185.6737999478355,
+            "trace_id": "bench-ab88b604-8b1b-483e-9d95-4bd4d4c63514",
+            "session_id": "e2b5e05e-513d-4fa2-8bb5-55586d4c8cd2",
+            "task_id": "368da6bc-2a47-4881-91a2-fe4f99001108",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 185.2958999807015,
+            "trace_id": "bench-885c4553-d566-4a7d-89b1-f5baca0ccce6",
+            "session_id": "eb9dfeda-69d3-4a13-a550-6996cade648d",
+            "task_id": "4c558683-0181-4c31-9ad6-17d134e21020",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 184.9919999949634,
+            "trace_id": "bench-112d6177-8521-471c-a286-13fc7cd674b3",
+            "session_id": "9e01536f-d0ac-45ec-9335-745beacf8e68",
+            "task_id": "7dce5dac-862c-4260-89ce-0682243c4e1e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 184.56439999863505,
+            "trace_id": "bench-b2d771e4-9b30-4c93-8af7-6226c06e7006",
+            "session_id": "bccff934-8b68-4abd-a449-d2d15303ab0f",
+            "task_id": "044f1072-4491-4e47-8294-0530ddef1898",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 183.83220001123846,
+            "trace_id": "bench-bfd2eef6-62b1-4d03-8efe-3718d5aa0f94",
+            "session_id": "6b982f81-5da3-4648-9493-0756f9de0065",
+            "task_id": "c0e5ed72-e0ae-43e1-8753-022382ffd7d6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 182.04829993192106,
+            "trace_id": "bench-ed2afec9-1f6e-45ea-ab83-a04f772a3048",
+            "session_id": "14a35929-6935-4c78-9085-eb3ca2eb567e",
+            "task_id": "65317872-c09b-4e2c-93de-a3d8b6c01bdc",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 128.43120004981756,
+            "trace_id": "bench-b2fa6e5a-c244-45b0-b51e-9d8f082ebb77",
+            "session_id": "d955d3e4-37af-47ed-8f98-88cd639a7493",
+            "task_id": "06a945a9-2ce3-4059-b0c6-53aa6df75040",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 128.07969993446022,
+            "trace_id": "bench-1678600e-5d02-4104-a3b6-a5d59055a351",
+            "session_id": "3d3eebc5-874c-48ff-a452-41c00700dfc5",
+            "task_id": "37c20102-49ce-4528-84c8-b1f513a780e8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 127.95240001287311,
+            "trace_id": "bench-4e6c75a2-c249-4f99-a673-907d2cb3b9b0",
+            "session_id": "2469b4a8-0ebc-4472-abf1-a00dc30c37b3",
+            "task_id": "ee628797-0017-4a33-87b8-e7960a0c316c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 128.30520002171397,
+            "trace_id": "bench-8456cf08-c85f-4212-bc93-f64b94f0c5f4",
+            "session_id": "c9a1fb42-f155-4d32-9cbd-d8d3c9b3d3b3",
+            "task_id": "d105c795-9568-4f4e-bf2e-2bae23ee8ec3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 128.21439991239458,
+            "trace_id": "bench-97806405-8c3c-4cc4-aebb-afe709e83007",
+            "session_id": "f574637a-9fa2-4e49-8683-8c0ea8cfd2bf",
+            "task_id": "bdcb1b39-120d-438a-a3c3-7c9435554f1d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 128.0314999166876,
+            "trace_id": "bench-09912091-7d8c-4b25-affc-16e35418f41d",
+            "session_id": "3a8c6791-de16-422a-ac8e-098949133675",
+            "task_id": "670b00ba-1058-4b9a-9ed8-1f41e01778d7",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 127.88419995922595,
+            "trace_id": "bench-5ad37489-76a1-45ee-b7bf-405d6a811fdb",
+            "session_id": "986e5fa6-73cc-433b-836a-33a3f86be2ca",
+            "task_id": "fd33d3d2-7dfb-43ab-b69f-dd43ec68b95e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 127.55650002509356,
+            "trace_id": "bench-de14f313-9027-4bac-83ec-ad8cc931e6e0",
+            "session_id": "2807b6c3-b639-4f5b-a918-3d4f92d68925",
+            "task_id": "252584e7-fa24-4075-9842-88f1126b83a6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 127.16250005178154,
+            "trace_id": "bench-4bcdf573-0b29-4cce-81f6-9f3d55879557",
+            "session_id": "cb753c30-2c04-47d6-a567-be366a0db805",
+            "task_id": "1a627e2e-bd27-4347-ac4b-c503f1133e0f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 126.87610008288175,
+            "trace_id": "bench-38c38722-642b-4e40-b674-567e55e9e908",
+            "session_id": "f541cf09-1324-45ba-91e0-b4a4996db89e",
+            "task_id": "9eab30f8-d8df-4dda-bb91-737eb1b55a95",
+            "status": "accepted"
+          }
+        ]
+      },
+      {
+        "concurrency": 20,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "elapsed_s": 0.537,
+        "rps": 93.03,
+        "count": 50,
+        "mean_ms": 184.05,
+        "p50_ms": 199.83,
+        "p95_ms": 218.85,
+        "p99_ms": 219.53,
+        "min_ms": 93.37,
+        "max_ms": 220.09,
+        "std_ms": 45.91,
+        "raw": [
+          {
+            "latency_ms": 208.8925999123603,
+            "trace_id": "bench-5bd9b7bf-8022-408a-b3de-8f3dba37dc16",
+            "session_id": "b58562b7-8c45-4b81-93db-aac41f2a3031",
+            "task_id": "ed93bab7-dcae-492c-a166-355cae9b1c7e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 209.48600000701845,
+            "trace_id": "bench-d993d65f-f6ca-429a-b392-b6b3246871ac",
+            "session_id": "9b210eab-70e4-4150-8bf2-e5b0474c0ee2",
+            "task_id": "647ca9c7-36b6-4e2c-b157-7f7610e6f78e",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 211.1324000870809,
+            "trace_id": "bench-e1f990cb-797f-45fc-9936-597ea491af95",
+            "session_id": "fa31a608-fd07-4ab8-a730-44b8ea894863",
+            "task_id": "7ae72857-32a8-4d2f-bb11-eee7034f0537",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 211.5270000649616,
+            "trace_id": "bench-e210385c-eb97-4d81-9140-dde908517023",
+            "session_id": "a6cfe59d-1b25-41c9-ae7e-196d71d77076",
+            "task_id": "3bfef848-b51f-4845-a302-af0004545916",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 212.90579997003078,
+            "trace_id": "bench-d7b71cc5-960a-48e2-8904-b101949c11c4",
+            "session_id": "c3f30151-bfb2-4f71-b9b5-74699b2b7f26",
+            "task_id": "bb0573e5-9a20-410c-93b8-b3926695681a",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 213.93740002531558,
+            "trace_id": "bench-8092b148-f86c-425e-b192-738cca5cae0a",
+            "session_id": "ab0c968b-2218-4896-91e2-722c344b4fc6",
+            "task_id": "bf394ee1-09db-4008-8471-53f8ffa978e0",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 214.17799999471754,
+            "trace_id": "bench-a948a7c8-d128-4473-becb-a9766eaf6e28",
+            "session_id": "fd782264-a7e6-4f48-93b6-01e90219e2e7",
+            "task_id": "3757f496-c3a5-45b2-b696-67388dfe93f8",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 214.56180000677705,
+            "trace_id": "bench-cba6587e-80a2-4a6c-acf5-704adbd18c9f",
+            "session_id": "851a21c3-967a-4381-bffd-715b90684174",
+            "task_id": "570e5456-7046-48bc-809c-a5936b3048ba",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 214.96900008060038,
+            "trace_id": "bench-2c902058-5d42-4c4b-ba48-07baceb59776",
+            "session_id": "a56e9aba-bae2-4856-b987-d0cb4ad4f6be",
+            "task_id": "b77e5427-4092-449d-8d89-57f935b36ef5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 215.949899982661,
+            "trace_id": "bench-76653f20-cd85-45a8-beda-c0025a2acd2f",
+            "session_id": "1302a663-db7a-4ff6-9c01-2d5f43f95cb2",
+            "task_id": "35254299-f89a-477a-8203-f27a0a96ce31",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 217.06439997069538,
+            "trace_id": "bench-f6143984-daa2-492c-8017-92c6f4d0a313",
+            "session_id": "78b5904e-7313-428b-95af-a638ae294efd",
+            "task_id": "90d3be31-df17-40bb-b664-0ad26b754ed1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 216.86090005096048,
+            "trace_id": "bench-2e4e1089-2ce9-479a-b246-e8454d46962b",
+            "session_id": "fdc2316a-f57e-424f-ba14-8050dac371e9",
+            "task_id": "b2fee281-e40d-44ed-8882-38ceaa2746fd",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 220.09269997943193,
+            "trace_id": "bench-a15cfc50-8a9d-4a70-b1e5-250f7f9f3064",
+            "session_id": "33669db5-9704-4e29-94be-f903849f0abb",
+            "task_id": "e733c969-fe81-46dc-9eac-4d24909e8cba",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 218.85570010636002,
+            "trace_id": "bench-13f6f29c-b38b-4b6f-af45-22db0c7258e7",
+            "session_id": "bb994032-fc21-44fc-9412-4f191b4733d8",
+            "task_id": "3080e043-5b79-43e8-8a8d-d8559d3601d5",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 218.94509997218847,
+            "trace_id": "bench-6ecc931a-62ce-4c3b-95bf-7873f79b027d",
+            "session_id": "b4a4a7f7-a99d-494a-a18b-a23d00dae630",
+            "task_id": "3e216ded-41f2-4e27-a790-d55600c12071",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 218.69360003620386,
+            "trace_id": "bench-39ee66b3-358e-4ef1-ab4d-fa58a64d5fad",
+            "session_id": "d8e37183-7cbd-407e-98ad-5b8f7b064860",
+            "task_id": "2431547b-2a78-4611-931b-4ee92c4b000f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 218.83320005144924,
+            "trace_id": "bench-6a7d4ae6-8e34-417f-947c-b787d552c65e",
+            "session_id": "4c4131ae-4a92-4b69-adbc-1a2d6706f430",
+            "task_id": "55c225f0-73c0-4e77-a043-e05973930c61",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 218.68869999889284,
+            "trace_id": "bench-49c14fb5-d1c6-49aa-9c81-4f21ca55eaeb",
+            "session_id": "6899d61f-38f2-4050-8126-f5f28433ab0d",
+            "task_id": "98fbd21d-a3fa-404a-99f9-64ab90211b8f",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 217.4457999644801,
+            "trace_id": "bench-c5999f60-f7d0-465e-90f8-37fe8f8a8a10",
+            "session_id": "b001f941-efce-4ff8-b656-dd2766c42a06",
+            "task_id": "190fdd9a-dca5-47b7-8bf6-446fd67b3f3b",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 217.2158999601379,
+            "trace_id": "bench-41520c7f-bb3a-4e5c-9f8f-b873986564d1",
+            "session_id": "21613856-04ae-4215-9a1b-4a8622a751b7",
+            "task_id": "9e57174c-d968-42db-8b69-fb835bcfe701",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.0716000283137,
+            "trace_id": "bench-48e85f4c-aad9-4132-a7f9-92787c2249e6",
+            "session_id": "def62c04-76e6-4270-b0d1-781a929c344c",
+            "task_id": "5ec18ead-4d64-45bd-afca-fb3e5eeab3bd",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.33919997047633,
+            "trace_id": "bench-1a75b4c0-702c-4b69-aefd-f96768aecf1d",
+            "session_id": "48556bea-fda0-45d3-a74a-247607deb4b5",
+            "task_id": "8454ebb4-2509-4697-96ab-658d4c42028b",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.7178000593558,
+            "trace_id": "bench-8f7d187e-7c38-4e1b-a4c6-847de6b0fc19",
+            "session_id": "4ceb7b8d-4ee6-4a51-a775-5d726cdb6868",
+            "task_id": "d8ebc1b6-e0b7-4819-904c-33144f3892ea",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.68669993896037,
+            "trace_id": "bench-7d5cf978-c45a-43be-8772-1ad38d19a631",
+            "session_id": "ed192942-bfa0-4af9-9161-6e667ca10956",
+            "task_id": "b9bd5767-9228-42f3-b7d3-ba72e5082470",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.41219994425774,
+            "trace_id": "bench-097fe6a8-079a-4967-9e6c-5a1a7eec5e26",
+            "session_id": "bc28798c-2833-49ae-9ba3-f7483bf501b9",
+            "task_id": "92ca71c9-838d-4229-9059-103f90d691e1",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 195.02129999455065,
+            "trace_id": "bench-af4bba2d-2ba4-456b-ae88-e87447959882",
+            "session_id": "282c40cb-0a3f-4d3b-825b-4d6c2cfc7237",
+            "task_id": "93953145-6f1b-4c86-89b4-1fb3cb8b2a47",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 194.93210001382977,
+            "trace_id": "bench-db64e94b-3dda-4026-b8d7-99ff1a9cac39",
+            "session_id": "bc081f61-faa1-478b-9549-e561b8166962",
+            "task_id": "75b9d3e5-a6a8-44e8-be2a-95d047cab5e4",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 194.94289997965097,
+            "trace_id": "bench-ea4896eb-8dda-49ba-857e-009026945732",
+            "session_id": "0961aaf6-a1ae-4044-8cc6-51fc8095da92",
+            "task_id": "4e2fe439-b1a5-4ff1-a7f3-47bfbdcb5102",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 194.66659997124225,
+            "trace_id": "bench-e8c4939e-ec35-4faf-b84c-8fc6fd9efb94",
+            "session_id": "81391494-1ae8-4fd8-b85d-0334437de482",
+            "task_id": "9e2d8cf6-f044-4961-af13-5d4871a974f3",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 200.0666999956593,
+            "trace_id": "bench-6e31afc3-70f1-4c6f-a503-3c72f650abfb",
+            "session_id": "01406807-258d-40b1-b6ce-460937684ee9",
+            "task_id": "e1fc2df2-7b83-4ccd-a186-0422a03031cb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.85649990849197,
+            "trace_id": "bench-487f21f6-1273-4044-83c6-00431e8b8179",
+            "session_id": "b9ee6911-296f-4842-90cf-6ead38d2a6b3",
+            "task_id": "5e608bde-edc6-433b-bc6b-912b2fe52fa6",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 200.56570007000118,
+            "trace_id": "bench-45d038d3-a673-4eed-b6ef-d8bf687a0b72",
+            "session_id": "7bb9b752-299b-4e18-8f1e-60b8af63adb6",
+            "task_id": "b437a15c-e533-469b-bfbf-29f4fa7e7088",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 200.49750001635402,
+            "trace_id": "bench-1fb6261a-bc0d-42cd-82f6-a013184686a7",
+            "session_id": "21481074-e00f-48d9-abee-717477f28c6d",
+            "task_id": "ca2a27c3-257d-42a5-90c4-7b6d80555a34",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 200.09460009168833,
+            "trace_id": "bench-7e296e84-e8dd-4d10-8ae6-2bfeac2b049c",
+            "session_id": "ab2858e4-b252-4862-93ed-30b539288d77",
+            "task_id": "5f3b26ec-a7b0-44f7-8c3c-26e1d6dba7d2",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.79440001770854,
+            "trace_id": "bench-c28c6ef0-ad4b-482d-b944-105d6664af66",
+            "session_id": "5f210bf9-29de-4914-8c05-327186683416",
+            "task_id": "71fb1b0c-a0a2-4616-8396-859fd6fff559",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.6361999772489,
+            "trace_id": "bench-4cda2af5-7c6a-4e57-8296-c4c0525aaade",
+            "session_id": "075e4937-72cd-425c-8d8f-4ac7a5f6e80a",
+            "task_id": "7c0cb4c6-f314-480f-9271-394105488603",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.54399997368455,
+            "trace_id": "bench-c4034f31-0893-4068-8a9f-6d0179041851",
+            "session_id": "556886c8-50d1-4b89-a45a-15e754a0b999",
+            "task_id": "42ae06f1-5fe1-44d6-a721-aa8971477b82",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.42059996537864,
+            "trace_id": "bench-0e73d32b-c020-4a93-a305-0afd4edc2383",
+            "session_id": "51f705b4-9cf9-4032-b02d-ecaa60b898f3",
+            "task_id": "eaa30963-2e76-4ae7-85b2-12227dd2d7be",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 199.42140008788556,
+            "trace_id": "bench-03c5ba50-7c90-434b-8e3b-ebaaed00349c",
+            "session_id": "c1083fbb-ec79-4be0-b96b-80dc18b1d0a8",
+            "task_id": "a0f29280-8b09-4d65-836a-2e046dc1357d",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 198.75510002020746,
+            "trace_id": "bench-1853a48c-b3c6-44ee-9688-30d25f276cdb",
+            "session_id": "cc982fd7-ae66-4b32-b634-1008d2bf2e01",
+            "task_id": "80e6ccfc-3abe-40ed-a818-662586e5f6bf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.58480002265424,
+            "trace_id": "bench-7f52cfac-b018-425e-91da-36fe7f834d98",
+            "session_id": "22e50fb6-d344-409d-8957-d9d34413d10c",
+            "task_id": "6eb5fbfe-d51f-4cdc-8c9f-364dd13c74ce",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.62450009211898,
+            "trace_id": "bench-27c87a1c-4406-42be-a916-cc6e1d55e12f",
+            "session_id": "78586104-b828-48b4-84dd-616860580565",
+            "task_id": "c677a7f7-7c8d-4816-9683-48fb6a4667ac",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.36639998946339,
+            "trace_id": "bench-be1c4602-e153-4be3-a999-cf24bc4476cd",
+            "session_id": "cc75fdfa-7cc7-41ba-a010-911a554a97e8",
+            "task_id": "371df13d-a120-4fb8-9d76-155bc26e1afb",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.50429999176413,
+            "trace_id": "bench-6a305544-2bdc-4fbc-804d-6612fc8d74b4",
+            "session_id": "0c8851cb-2611-4b36-a9e3-9263aa04ca10",
+            "task_id": "2c2d991c-ab0d-41c4-b8d2-87558ac2cad9",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.67769991513342,
+            "trace_id": "bench-7a210498-d2e2-4370-b90c-61c957765553",
+            "session_id": "da275040-3b58-4b88-a6d2-a0b5ec902dc5",
+            "task_id": "6c7a9efd-0b02-484c-9bc7-3c91e5097782",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 94.01859994977713,
+            "trace_id": "bench-a47f27dd-4218-4af7-8009-3ed449aafc43",
+            "session_id": "4655d572-e0a3-4326-80bc-2b7ecd05cd7a",
+            "task_id": "50e50a70-07ac-41a9-a10d-f31638ac3437",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 94.08359997905791,
+            "trace_id": "bench-d54ab147-f4bc-40ad-8503-991f0a6f248e",
+            "session_id": "175cdc7f-d02f-444d-8642-bd0d4e6c3b9c",
+            "task_id": "3c6fceab-ffe8-4b87-918e-2715049306bf",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 94.02770001906902,
+            "trace_id": "bench-ecbe8d48-a7e3-438e-bf99-df6d18b64e72",
+            "session_id": "f0f9e020-9485-46b3-89b2-84b68c01b020",
+            "task_id": "a6bb37a4-da20-49bd-9ae3-08bfaadcf84c",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.9483999973163,
+            "trace_id": "bench-0a261570-a2bb-421a-81a2-88bb7e94e689",
+            "session_id": "6cd7251d-69d1-4f7f-a3a4-de8569f3bd70",
+            "task_id": "45ad3104-f825-4ff7-8c2f-72cce6a040aa",
+            "status": "accepted"
+          },
+          {
+            "latency_ms": 93.78220001235604,
+            "trace_id": "bench-6c870186-c4c7-4997-842f-289a16bc07b1",
+            "session_id": "7ba0bc2f-ec37-4ef4-bf6f-3b85e305ea0b",
+            "task_id": "6d642c14-110a-465d-8e68-55755ce2b99d",
+            "status": "accepted"
+          }
+        ]
+      }
+    ]
+  },
+  "sync_baseline": {
+    "profile": "controlled",
+    "processing_delay_ms": 2300.0,
+    "latency": {
+      "summary": {
+        "count": 100,
+        "mean_ms": 2331.74,
+        "p50_ms": 2331.7,
+        "p95_ms": 2342.26,
+        "p99_ms": 2363.27,
+        "min_ms": 2315.21,
+        "max_ms": 2447.22,
+        "std_ms": 13.75
+      },
+      "raw": [
+        {
+          "trace_id": "bench-f587635b-b3b4-41e8-967d-ac17c071593a",
+          "latency_ms": 2362.42,
+          "api_ack_ms": 62.42,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-2e8e6f55-9e9c-4b49-9571-7bdd71e1c249",
+          "latency_ms": 2315.21,
+          "api_ack_ms": 15.21,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-8a977f93-fc7b-45c7-8f1d-3c46a51fd141",
+          "latency_ms": 2332.22,
+          "api_ack_ms": 32.22,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-85e71522-08ac-473d-8282-3116e26b3d9d",
+          "latency_ms": 2328.09,
+          "api_ack_ms": 28.09,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-76d533db-9b2b-4e0b-894d-5ace91847e26",
+          "latency_ms": 2324.57,
+          "api_ack_ms": 24.57,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-e64a53e6-e977-4546-8d32-97aa27594b50",
+          "latency_ms": 2318.86,
+          "api_ack_ms": 18.86,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-621d8422-e10a-4805-a7eb-f721a032dfb0",
+          "latency_ms": 2321.61,
+          "api_ack_ms": 21.61,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-361f3c3a-b7d9-439e-b3c9-d8f57d6290a6",
+          "latency_ms": 2320.19,
+          "api_ack_ms": 20.19,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-7f631bfb-0f00-4d0d-a039-2b24b1c4c2af",
+          "latency_ms": 2318.31,
+          "api_ack_ms": 18.31,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-367da087-e096-42f0-8408-577ac0c67add",
+          "latency_ms": 2319.47,
+          "api_ack_ms": 19.47,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-5d836acf-8e4e-4ea4-a23c-45c8cd8eb8fa",
+          "latency_ms": 2318.03,
+          "api_ack_ms": 18.03,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-21500ea1-7dd7-4bc3-a882-d68a9ccf9c8f",
+          "latency_ms": 2326.3,
+          "api_ack_ms": 26.3,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-6c52edd3-6894-4b72-8f00-9a884d86c123",
+          "latency_ms": 2318.75,
+          "api_ack_ms": 18.75,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c4ab82c6-cd61-42ac-9ef4-dd09c405ea87",
+          "latency_ms": 2319.26,
+          "api_ack_ms": 19.26,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c44d2fa7-9e8a-4829-8793-92f5e8d0ce57",
+          "latency_ms": 2447.22,
+          "api_ack_ms": 147.22,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-7a6a164d-9e6a-4494-9983-e67632f9bc8f",
+          "latency_ms": 2334.73,
+          "api_ack_ms": 34.73,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-07eb38f7-d08d-4432-b618-bbebaa8c2d15",
+          "latency_ms": 2343.59,
+          "api_ack_ms": 43.59,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c1bcd364-b0b0-4799-9f05-7b8433f6e1a9",
+          "latency_ms": 2337.94,
+          "api_ack_ms": 37.94,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c78b9b3d-d5ce-4c68-96b8-7fcf3af7a6ed",
+          "latency_ms": 2337.73,
+          "api_ack_ms": 37.73,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-49fddafe-3384-48f5-8729-10e77a508e9e",
+          "latency_ms": 2338.7,
+          "api_ack_ms": 38.7,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-f82b3da7-09a6-455f-8f7d-5c37def85a50",
+          "latency_ms": 2329.55,
+          "api_ack_ms": 29.55,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-a233a122-74eb-4339-aafe-e5923d0de72f",
+          "latency_ms": 2334.52,
+          "api_ack_ms": 34.52,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-bd2f63b4-9a89-4a2b-a386-da0c4c9f015c",
+          "latency_ms": 2334.54,
+          "api_ack_ms": 34.54,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-363b2dbc-23c1-413e-8434-a689be11bcbe",
+          "latency_ms": 2334.33,
+          "api_ack_ms": 34.33,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-87fa8bc8-0dff-41a0-ae63-8f5d6de190bf",
+          "latency_ms": 2334.03,
+          "api_ack_ms": 34.03,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-891863eb-e59d-4410-a053-b080e658cdac",
+          "latency_ms": 2334.8,
+          "api_ack_ms": 34.8,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-2812d2cb-bdb2-4a65-b097-303e2b74aa05",
+          "latency_ms": 2327.52,
+          "api_ack_ms": 27.52,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-b149f29b-7bec-4bee-8fad-8c844eedbc5a",
+          "latency_ms": 2347.45,
+          "api_ack_ms": 47.45,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-d8fa20f4-e45c-49c7-802a-e62fa396b4b1",
+          "latency_ms": 2342.25,
+          "api_ack_ms": 42.25,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ad5cbf67-893e-44db-aa5f-8de053370db3",
+          "latency_ms": 2340.15,
+          "api_ack_ms": 40.15,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-de508c5f-fd5b-4d6f-9a0d-394ea186eff4",
+          "latency_ms": 2337.02,
+          "api_ack_ms": 37.02,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-73497550-b45b-426a-bb37-9b44b6f0f792",
+          "latency_ms": 2329.09,
+          "api_ack_ms": 29.09,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-e092188a-c130-46c0-8089-3ec95e5b7874",
+          "latency_ms": 2335.91,
+          "api_ack_ms": 35.91,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c93bdf51-a0e1-4017-a6d1-490b10e5d5ff",
+          "latency_ms": 2325.54,
+          "api_ack_ms": 25.54,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-0ea28bbf-c1b2-4b33-b4a5-50e4d8665510",
+          "latency_ms": 2320.76,
+          "api_ack_ms": 20.76,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-f771ccb3-4302-4d2e-a05e-c54e45b441ef",
+          "latency_ms": 2320.93,
+          "api_ack_ms": 20.93,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-6c24871f-329a-43a1-b8bd-52ad188a0bcf",
+          "latency_ms": 2320.66,
+          "api_ack_ms": 20.66,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-7bfda5ca-0246-43f0-be9c-772002a9079a",
+          "latency_ms": 2326.99,
+          "api_ack_ms": 26.99,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-69a86d61-07fa-454d-85cc-8fde23600c70",
+          "latency_ms": 2326.45,
+          "api_ack_ms": 26.45,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-d332fbf0-0ee2-4ad0-bf86-82c96595cd2b",
+          "latency_ms": 2323.37,
+          "api_ack_ms": 23.37,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-be5d8b0e-69bb-41d8-966e-5ad69489c906",
+          "latency_ms": 2327.75,
+          "api_ack_ms": 27.75,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-25b2578f-1334-4283-899e-455f8088176c",
+          "latency_ms": 2324.85,
+          "api_ack_ms": 24.85,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-8f4516d5-51e6-4e01-bfd6-e51e4eb98f1c",
+          "latency_ms": 2327.17,
+          "api_ack_ms": 27.17,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-0ac9dff1-1d28-4ce3-b521-649822c552b4",
+          "latency_ms": 2342.35,
+          "api_ack_ms": 42.35,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-f45aa4d7-ffa4-4a69-8d9f-d05e5bbfb4bd",
+          "latency_ms": 2321.07,
+          "api_ack_ms": 21.07,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-02340c3d-247e-4ae2-bf3d-e90f3d1de23d",
+          "latency_ms": 2335.19,
+          "api_ack_ms": 35.19,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-571716ac-25f5-4bc7-87ca-f50438cc4db6",
+          "latency_ms": 2337.68,
+          "api_ack_ms": 37.68,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-0b80aeda-1122-4f9c-acda-3cbad2f83b5f",
+          "latency_ms": 2337.59,
+          "api_ack_ms": 37.59,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-1f8a8742-75d6-4b79-9fa2-13022e17884e",
+          "latency_ms": 2328.57,
+          "api_ack_ms": 28.57,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-da4a7872-89f7-4451-8b43-3f93c5911edb",
+          "latency_ms": 2334.33,
+          "api_ack_ms": 34.33,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-83321dd7-ced9-4d58-b52c-ca08d51dc426",
+          "latency_ms": 2336.62,
+          "api_ack_ms": 36.62,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-b2612cdb-3326-4681-9d72-7bd0c835c191",
+          "latency_ms": 2320.49,
+          "api_ack_ms": 20.49,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-17b66c1c-afa0-43f8-b8e8-e2b8b011658c",
+          "latency_ms": 2330.92,
+          "api_ack_ms": 30.92,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-439c1ab0-3aa9-4b06-87d5-cef909bfa3a8",
+          "latency_ms": 2334.0,
+          "api_ack_ms": 34.0,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-379a9929-7a18-4e8e-8e37-c3f2da396da9",
+          "latency_ms": 2337.28,
+          "api_ack_ms": 37.28,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-a62a3f15-8974-451f-a4fe-6d455680f5cc",
+          "latency_ms": 2327.35,
+          "api_ack_ms": 27.35,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-936112d9-6282-4645-a665-66b6ea0553a7",
+          "latency_ms": 2332.44,
+          "api_ack_ms": 32.44,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-1648b25d-9ab0-4fe2-992c-951c9b76c133",
+          "latency_ms": 2330.65,
+          "api_ack_ms": 30.65,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-63d96b5c-4512-4e96-a46c-38e2015bf31d",
+          "latency_ms": 2331.8,
+          "api_ack_ms": 31.8,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-bd78cb52-706c-410b-8711-f3b28fcde395",
+          "latency_ms": 2334.62,
+          "api_ack_ms": 34.62,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-0539adbf-9db7-43b2-afbb-78b2cf689b3c",
+          "latency_ms": 2336.53,
+          "api_ack_ms": 36.53,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-68ecd91d-d3e1-463a-bbcc-8b2d3c6acf83",
+          "latency_ms": 2329.65,
+          "api_ack_ms": 29.65,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-7d654438-3f75-4c5c-9425-77c5c7432d6e",
+          "latency_ms": 2334.73,
+          "api_ack_ms": 34.73,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-6ee07ee9-5e93-401d-9239-74025ee902f1",
+          "latency_ms": 2329.84,
+          "api_ack_ms": 29.84,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-936c4294-b272-4fc5-9cfd-5cbbf25e2199",
+          "latency_ms": 2334.57,
+          "api_ack_ms": 34.57,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-96a6b160-9143-4a4c-b419-457161970583",
+          "latency_ms": 2330.46,
+          "api_ack_ms": 30.46,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ed0e1417-4c05-4f0d-ad13-7d3facccefcb",
+          "latency_ms": 2317.41,
+          "api_ack_ms": 17.41,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-55c2ba86-48d3-40ae-859c-0082278aa9bc",
+          "latency_ms": 2321.92,
+          "api_ack_ms": 21.92,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-bc79ba9c-3d05-4a0c-b1e5-d7c00fc00579",
+          "latency_ms": 2320.58,
+          "api_ack_ms": 20.58,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-b414f137-f82b-4fe9-8788-0fe7db6085e6",
+          "latency_ms": 2324.79,
+          "api_ack_ms": 24.79,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ce942064-6270-48b8-9847-b32a979e7eb9",
+          "latency_ms": 2324.88,
+          "api_ack_ms": 24.88,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-6ac38724-ca4a-4122-adb2-ac95110f45ac",
+          "latency_ms": 2324.01,
+          "api_ack_ms": 24.01,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-89658ef9-c6a3-4356-a16b-b064647ac095",
+          "latency_ms": 2321.52,
+          "api_ack_ms": 21.52,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-01057806-17b8-47ef-aaf2-45da27a2914b",
+          "latency_ms": 2327.3,
+          "api_ack_ms": 27.3,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-902efcbd-7104-4deb-a30f-aac8e2c0c615",
+          "latency_ms": 2328.22,
+          "api_ack_ms": 28.22,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-06f98ec4-3cc2-46c4-b400-112c9ca7bd00",
+          "latency_ms": 2331.83,
+          "api_ack_ms": 31.83,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-eaa4d03f-c5fb-4424-ab7d-34561855c62d",
+          "latency_ms": 2329.91,
+          "api_ack_ms": 29.91,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ae6d1357-73b4-4641-a8c7-302e602744fd",
+          "latency_ms": 2331.91,
+          "api_ack_ms": 31.91,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-944196ad-0c39-4467-98dd-c9237cc6fa25",
+          "latency_ms": 2333.44,
+          "api_ack_ms": 33.44,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ce7e03b1-3ad9-47bf-9898-3c3b44244070",
+          "latency_ms": 2338.05,
+          "api_ack_ms": 38.05,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-2dcb3f30-1d19-4df5-a782-94c5b1c88828",
+          "latency_ms": 2333.66,
+          "api_ack_ms": 33.66,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-d2b4a708-76e7-4a5e-ad93-4826d3792f1d",
+          "latency_ms": 2330.74,
+          "api_ack_ms": 30.74,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-02c2369c-9f65-4257-a783-749c71da8a1c",
+          "latency_ms": 2335.21,
+          "api_ack_ms": 35.21,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-c55d5b25-ce60-43c2-b121-3bc7b1ab569b",
+          "latency_ms": 2339.14,
+          "api_ack_ms": 39.14,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-1f5f993a-3840-413a-b1b6-5c9a7320b02e",
+          "latency_ms": 2337.02,
+          "api_ack_ms": 37.02,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-25d7a2d0-6afd-48a4-9f51-b39c69baf4a1",
+          "latency_ms": 2327.97,
+          "api_ack_ms": 27.97,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-1ebc912d-66fc-43ac-88f0-c14a7577b868",
+          "latency_ms": 2334.27,
+          "api_ack_ms": 34.27,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-18521519-3b14-4052-847f-2aa6d81e36c4",
+          "latency_ms": 2331.81,
+          "api_ack_ms": 31.81,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-a6b50df5-bf9d-41cd-b0fb-ca9c303c1a8e",
+          "latency_ms": 2332.72,
+          "api_ack_ms": 32.72,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-651fa832-51d0-4575-8764-6ff1f5bf8b6f",
+          "latency_ms": 2333.21,
+          "api_ack_ms": 33.21,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-eb6ab3b0-7ef3-46de-b030-c90d60bb09e2",
+          "latency_ms": 2330.81,
+          "api_ack_ms": 30.81,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-ada1e8f0-dde2-40d9-89e8-e07bfc0e6c19",
+          "latency_ms": 2331.61,
+          "api_ack_ms": 31.61,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-e86c2374-3b43-4e48-acbd-0ea8d3cbf6fc",
+          "latency_ms": 2333.18,
+          "api_ack_ms": 33.18,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-67612382-32bb-47d1-934c-666cb767f320",
+          "latency_ms": 2331.17,
+          "api_ack_ms": 31.17,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-49f7c393-1128-4d7d-a4e8-d4dbe3205d98",
+          "latency_ms": 2332.28,
+          "api_ack_ms": 32.28,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-fb55f58d-1701-4832-a7ef-8b73f8f84dbe",
+          "latency_ms": 2335.96,
+          "api_ack_ms": 35.96,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-a422dcca-1e41-48ff-9c83-942bdbab2b9c",
+          "latency_ms": 2338.34,
+          "api_ack_ms": 38.34,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-d6b1dde9-e18b-472c-90e6-67a9191f00de",
+          "latency_ms": 2334.19,
+          "api_ack_ms": 34.19,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-a181583d-ea5b-47e9-81e9-e8652a0bd978",
+          "latency_ms": 2325.49,
+          "api_ack_ms": 25.49,
+          "processing_delay_ms": 2300.0
+        },
+        {
+          "trace_id": "bench-63eea580-5291-41b1-a1b4-e65672f4c024",
+          "latency_ms": 2331.92,
+          "api_ack_ms": 31.92,
+          "processing_delay_ms": 2300.0
+        }
+      ]
+    },
+    "throughput_by_concurrency": [
+      {
+        "concurrency": 1,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "rps": 0.43,
+        "mean_ms": 2330.16,
+        "p95_ms": 2353.85,
+        "p99_ms": 2364.4,
+        "processing_delay_ms": 2300.0,
+        "model": "controlled_sync_baseline"
+      },
+      {
+        "concurrency": 2,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "rps": 0.85,
+        "mean_ms": 2342.89,
+        "p95_ms": 2392.19,
+        "p99_ms": 2398.71,
+        "processing_delay_ms": 2300.0,
+        "model": "controlled_sync_baseline"
+      },
+      {
+        "concurrency": 5,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "rps": 2.08,
+        "mean_ms": 2405.5,
+        "p95_ms": 2587.71,
+        "p99_ms": 2590.05,
+        "processing_delay_ms": 2300.0,
+        "model": "controlled_sync_baseline"
+      },
+      {
+        "concurrency": 10,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "rps": 4.07,
+        "mean_ms": 2457.53,
+        "p95_ms": 2485.18,
+        "p99_ms": 2485.66,
+        "processing_delay_ms": 2300.0,
+        "model": "controlled_sync_baseline"
+      },
+      {
+        "concurrency": 20,
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "rps": 8.05,
+        "mean_ms": 2484.05,
+        "p95_ms": 2518.85,
+        "p99_ms": 2519.53,
+        "processing_delay_ms": 2300.0,
+        "model": "controlled_sync_baseline"
+      }
+    ]
+  },
+  "e2e": {
+    "profile": "controlled",
+    "total_requests": 100,
+    "successful": 100,
+    "errors": 0,
+    "api_ack": {
+      "count": 100,
+      "mean_ms": 31.74,
+      "p50_ms": 31.71,
+      "p95_ms": 42.26,
+      "p99_ms": 63.27,
+      "min_ms": 15.21,
+      "max_ms": 147.22,
+      "std_ms": 13.74
+    },
+    "queue_wait": {
+      "mean_ms": 0.0,
+      "p95_ms": 0.0,
+      "count": 100
+    },
+    "processing": {
+      "mean_ms": 2300.0,
+      "p95_ms": 2300.0,
+      "count": 100
+    },
+    "total": {
+      "mean_ms": 2331.74,
+      "p95_ms": 2342.26,
+      "count": 100
+    },
+    "raw": []
+  },
+  "context_isolation": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "different_users_different_modes",
+        "passed": true,
+        "details": {
+          "a": "copywriter",
+          "b": "programmer"
+        }
+      },
+      {
+        "name": "different_users_different_sessions",
+        "passed": true,
+        "details": {
+          "a": "38465810-3aae-48e0-aca9-cb289a4b94dd",
+          "b": "89af921e-2c3b-4a8f-9de1-ad20bd1e1719"
+        }
+      },
+      {
+        "name": "reset_one_does_not_affect_other",
+        "passed": true,
+        "details": {
+          "b_after_a_reset": "programmer"
+        }
+      }
+    ]
+  },
+  "routing_accuracy": {
+    "passed": true,
+    "cases": [
+      {
+        "text": "Напиши python функцию сортировки",
+        "expected_agent": "programmer",
+        "actual_agent": "programmer",
+        "passed": true
+      },
+      {
+        "text": "Как исправить баг в javascript?",
+        "expected_agent": "programmer",
+        "actual_agent": "programmer",
+        "passed": true
+      },
+      {
+        "text": "Напиши sql запрос для выборки",
+        "expected_agent": "programmer",
+        "actual_agent": "programmer",
+        "passed": true
+      },
+      {
+        "text": "Как настроить docker контейнер?",
+        "expected_agent": "programmer",
+        "actual_agent": "programmer",
+        "passed": true
+      },
+      {
+        "text": "Объясни что такое инфляция",
+        "expected_agent": "economist",
+        "actual_agent": "economist",
+        "passed": true
+      },
+      {
+        "text": "Как рассчитать ВВП страны?",
+        "expected_agent": "economist",
+        "actual_agent": "economist",
+        "passed": true
+      },
+      {
+        "text": "Что такое инвестиции в акции?",
+        "expected_agent": "economist",
+        "actual_agent": "economist",
+        "passed": true
+      },
+      {
+        "text": "Придумай слоган для нового продукта",
+        "expected_agent": "copywriter",
+        "actual_agent": "copywriter",
+        "passed": true
+      },
+      {
+        "text": "Напиши рекламный текст для кофейни",
+        "expected_agent": "copywriter",
+        "actual_agent": "copywriter",
+        "passed": true
+      },
+      {
+        "text": "Создай маркетинговое описание товара",
+        "expected_agent": "copywriter",
+        "actual_agent": "copywriter",
+        "passed": true
+      },
+      {
+        "text": "Привет, как дела?",
+        "expected_agent": "chat",
+        "actual_agent": "chat",
+        "passed": true
+      },
+      {
+        "text": "Расскажи о себе",
+        "expected_agent": "chat",
+        "actual_agent": "chat",
+        "passed": true
+      }
+    ]
+  },
+  "fault_recovery": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "stuck_running_task_marked_failed",
+        "passed": true,
+        "details": {
+          "recovered": 1
+        }
+      }
+    ]
+  },
+  "summary": {
+    "async_api_p95_ms": 42.26,
+    "async_api_mean_ms": 31.74,
+    "max_async_rps": 93.03,
+    "max_sync_baseline_rps": 8.05,
+    "all_criteria_passed": true
+  }
+}

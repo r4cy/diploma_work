@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "started_at": "2026-05-03T08:17:20.762581+00:00",
+    "base_url": "http://localhost:8000",
+    "criteria": [
+      "Время ответа",
+      "Пропускная способность",
+      "Изоляция контекста",
+      "Маршрутизация",
+      "Устойчивость к сбоям"
+    ],
+    "finished_at": "2026-05-03T08:17:33.325317+00:00",
+    "duration_s": 12.563
+  },
+  "results": {
+    "response_time": {
+      "criterion": "Время ответа",
+      "passed": true,
+      "summary": {
+        "count": 20,
+        "mean_ms": 66.0,
+        "p50_ms": 65.24,
+        "p95_ms": 78.65,
+        "max_ms": 87.6
+      },
+      "raw": [
+        {
+          "trace_id": "latency-57768b60-b47b-48aa-b25f-4e69269e6a52",
+          "task_id": "0c007b5b-58e5-426c-807f-c71f85333e45",
+          "latency_ms": 58.38
+        },
+        {
+          "trace_id": "latency-a8627d41-6e57-4b1c-97e0-ce3138af4b80",
+          "task_id": "71701745-efbd-4103-b01d-7a9558e9dead",
+          "latency_ms": 67.65
+        },
+        {
+          "trace_id": "latency-e2f41ada-d071-4f45-b810-76d8b176e425",
+          "task_id": "5cc9c6e1-0f54-42e1-9006-8946d53d3adb",
+          "latency_ms": 59.55
+        },
+        {
+          "trace_id": "latency-b92df6d5-73db-490a-836a-b24c18f27f03",
+          "task_id": "0811b306-2e44-4abd-8cb7-201e7c611130",
+          "latency_ms": 63.01
+        },
+        {
+          "trace_id": "latency-7e24d34f-2279-4d4b-aaca-0e6419829fa6",
+          "task_id": "fe801009-ae46-4a91-9211-b33c6ff9a6d9",
+          "latency_ms": 65.45
+        },
+        {
+          "trace_id": "latency-e4f9dd13-77a5-4aff-bb89-a550862d8a6f",
+          "task_id": "bb697716-6395-489c-b161-42537decf082",
+          "latency_ms": 58.95
+        },
+        {
+          "trace_id": "latency-0a087f16-d9eb-4960-a02b-039d29b155e8",
+          "task_id": "41f5057d-8e9e-4b58-a023-e3fe4c881f4e",
+          "latency_ms": 66.96
+        },
+        {
+          "trace_id": "latency-091da712-ac69-4269-b591-e8dfc7f09456",
+          "task_id": "6e16edb8-c0ac-454b-a718-ac787d890be4",
+          "latency_ms": 69.91
+        },
+        {
+          "trace_id": "latency-73f4fa73-7348-4cb2-aa7d-2c613951e282",
+          "task_id": "d9cd3115-0223-48f0-9d4d-3d628cfcf2b2",
+          "latency_ms": 63.93
+        },
+        {
+          "trace_id": "latency-b97bf7c7-e594-4fe7-8a3f-0fd23ab148d2",
+          "task_id": "1f2226d9-dbaa-4c22-ae7a-920dada47dfd",
+          "latency_ms": 62.54
+        },
+        {
+          "trace_id": "latency-142bec32-759a-4811-a814-a851fb04d384",
+          "task_id": "f057448b-365d-42c5-8a24-46a018ec4193",
+          "latency_ms": 63.76
+        },
+        {
+          "trace_id": "latency-f4405fa8-6e48-4d5a-a69c-a3d11093daf9",
+          "task_id": "690a2241-0156-45a0-b195-5a12350c7bc4",
+          "latency_ms": 87.6
+        },
+        {
+          "trace_id": "latency-7152fbb4-b00b-4213-9ef9-8458000ed3e5",
+          "task_id": "d5469db7-5d2a-4cc7-87fb-ea3e4ae08f4e",
+          "latency_ms": 75.64
+        },
+        {
+          "trace_id": "latency-48fc6c9e-4ef7-46d0-9a63-b86e1b1f2d42",
+          "task_id": "df8556ba-f27d-499b-bbb5-2f8b03ba9bf3",
+          "latency_ms": 57.2
+        },
+        {
+          "trace_id": "latency-e77df730-e0d4-490b-8e8a-26422b68da2e",
+          "task_id": "254cf4a1-afc9-4e0c-af56-434dc0e08fc0",
+          "latency_ms": 67.63
+        },
+        {
+          "trace_id": "latency-dec77fcb-0492-47dd-ae51-3d81f66e8f77",
+          "task_id": "9e8fa76f-318d-491d-bee7-5ad9ea8bba7d",
+          "latency_ms": 59.18
+        },
+        {
+          "trace_id": "latency-fac3fbcf-44d2-4540-ac8d-d7f7e11e8ccc",
+          "task_id": "2be13519-0be9-4c0a-97d0-64a2057f802c",
+          "latency_ms": 65.24
+        },
+        {
+          "trace_id": "latency-577e0b03-c02f-45af-b5ce-534798819ab4",
+          "task_id": "24b8b981-bf5e-4210-9667-b3490f1d8fa6",
+          "latency_ms": 63.3
+        },
+        {
+          "trace_id": "latency-cdcae8a8-e04d-40c1-a850-a4f7d2f47f0e",
+          "task_id": "3e65cf7b-2e49-4ea4-a216-81029f0a6a1e",
+          "latency_ms": 65.53
+        },
+        {
+          "trace_id": "latency-c0dcabbf-b4b8-4597-9938-0bce9d6e300c",
+          "task_id": "ec94d8f4-252e-41e2-8509-4863d59cadaa",
+          "latency_ms": 78.65
+        }
+      ]
+    },
+    "throughput": {
+      "criterion": "Пропускная способность",
+      "passed": true,
+      "rows": [
+        {
+          "concurrency": 1,
+          "total_requests": 10,
+          "successful": 10,
+          "errors": 0,
+          "rps": 15.16,
+          "count": 10,
+          "mean_ms": 65.9,
+          "p50_ms": 64.91,
+          "p95_ms": 78.14,
+          "max_ms": 78.14
+        },
+        {
+          "concurrency": 2,
+          "total_requests": 10,
+          "successful": 10,
+          "errors": 0,
+          "rps": 30.38,
+          "count": 10,
+          "mean_ms": 61.86,
+          "p50_ms": 63.33,
+          "p95_ms": 73.59,
+          "max_ms": 73.59
+        },
+        {
+          "concurrency": 5,
+          "total_requests": 10,
+          "successful": 10,
+          "errors": 0,
+          "rps": 58.88,
+          "count": 10,
+          "mean_ms": 71.43,
+          "p50_ms": 73.58,
+          "p95_ms": 94.51,
+          "max_ms": 94.51
+        },
+        {
+          "concurrency": 10,
+          "total_requests": 10,
+          "successful": 10,
+          "errors": 0,
+          "rps": 28.88,
+          "count": 10,
+          "mean_ms": 299.62,
+          "p50_ms": 282.68,
+          "p95_ms": 343.27,
+          "max_ms": 343.27
+        },
+        {
+          "concurrency": 20,
+          "total_requests": 10,
+          "successful": 10,
+          "errors": 0,
+          "rps": 31.83,
+          "count": 10,
+          "mean_ms": 287.22,
+          "p50_ms": 273.93,
+          "p95_ms": 312.25,
+          "max_ms": 312.25
+        }
+      ]
+    },
+    "context_isolation": {
+      "criterion": "Изоляция контекста",
+      "passed": true,
+      "checks": [
+        {
+          "name": "different_modes",
+          "passed": true,
+          "details": {
+            "a": "copywriter",
+            "b": "programmer"
+          }
+        },
+        {
+          "name": "different_sessions",
+          "passed": true,
+          "details": {
+            "a": "8aab76b2-ef5c-479f-89ed-9f563427cc77",
+            "b": "785ab4b0-7d34-410a-a1fb-633815a9fb0f"
+          }
+        },
+        {
+          "name": "reset_a_does_not_affect_b",
+          "passed": true,
+          "details": {
+            "b_after": "programmer"
+          }
+        }
+      ]
+    },
+    "routing": {
+      "criterion": "Маршрутизация",
+      "passed": true,
+      "cases": [
+        {
+          "text": "Напиши python функцию сортировки",
+          "expected_agent": "programmer",
+          "actual_agent": "programmer",
+          "route_reason": "keyword_score:2",
+          "passed": true
+        },
+        {
+          "text": "Объясни инфляцию простыми словами",
+          "expected_agent": "economist",
+          "actual_agent": "economist",
+          "route_reason": "keyword_score:1",
+          "passed": true
+        },
+        {
+          "text": "Придумай слоган для нового продукта",
+          "expected_agent": "copywriter",
+          "actual_agent": "copywriter",
+          "route_reason": "keyword_score:1",
+          "passed": true
+        },
+        {
+          "text": "Привет, как дела?",
+          "expected_agent": "chat",
+          "actual_agent": "chat",
+          "route_reason": "default:chat",
+          "passed": true
+        }
+      ]
+    },
+    "fault_recovery": {
+      "criterion": "Устойчивость к сбоям",
+      "passed": true,
+      "trace_id": "exp-79504795-f65f-4bcf-a1f4-7f309e4b6d48",
+      "task_id": "77d13b7f-7798-4ff6-bf3c-037378ca1db3",
+      "session_id": "011ac757-e011-4f4a-980d-9c76d4bbcafa",
+      "checks": [
+        {
+          "name": "task_created",
+          "passed": true,
+          "details": {
+            "initial_status": "queued"
+          }
+        },
+        {
+          "name": "session_persisted",
+          "passed": true,
+          "details": {
+            "session_id": "011ac757-e011-4f4a-980d-9c76d4bbcafa"
+          }
+        },
+        {
+          "name": "task_reaches_terminal_state",
+          "passed": true,
+          "details": {
+            "final_status": "done"
+          }
+        }
+      ]
+    }
+  },
+  "summary": [
+    {
+      "criterion": "Время ответа",
+      "passed": true
+    },
+    {
+      "criterion": "Пропускная способность",
+      "passed": true
+    },
+    {
+      "criterion": "Изоляция контекста",
+      "passed": true
+    },
+    {
+      "criterion": "Маршрутизация",
+      "passed": true
+    },
+    {
+      "criterion": "Устойчивость к сбоям",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}
